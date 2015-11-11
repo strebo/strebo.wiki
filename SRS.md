@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)
-Software Requirements Specification  
-Version 1.3
+**Software Requirements Specification**  
+**Version 1.3**
 
 # Software Requirements Specification  
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -101,7 +101,7 @@ The diagram under „2. Overall Description“ provides an overview over all Use
 The Trend Board is one main function that is provided by strebo, accessible by everyone. The following features are planned:
 * Show trends of supported networks
   * Recent posts and upcoming trends of the networks supported by strebo
-  * More information about this use case can be found at UC1.
+  * More information about this use case can be found at [UC-1](https://github.com/strebo/strebo/wiki/UC-1).
 * Show statistics about trends etc.
   * Statistics like number of tweets with a specific hashtag in the last 30 minutes, topics that are talked about for over 48 hours
 * Show trends depending on specified factors
@@ -128,7 +128,7 @@ Search for specific posts and news in the supported Social Networks. Does not re
 Provides the functionality to connect to the supported Social Media Networks. This function uses the use case „Connect to Supported Social Networks“.
 There will be one icon per Social Network to display which Networks are currently connected. These icons will also open a pop-up window where the user can provide his/her user credentials for connecting to the Social Media Network.
 Required to be able to access the Personal Dashboard.
-More information about this use case can be found at UC2
+More information about this use case can be found at [UC-2](https://github.com/strebo/strebo/wiki/UC-2).
 
 ### 3.1.5 Connect to Supported Social Networks  
 This function uses the different APIs provided by the Social Media Networks. 
