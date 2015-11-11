@@ -1,9 +1,58 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)
 Software Requirements Specification  
-Version 1.3  
-# Table of Contents  
+Version 1.3
 
 # Software Requirements Specification  
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  
+
+- [Software Requirements Specification](#software-requirements-specification)
+- [1. Introduction](#1-introduction)
+  - [1.1 Purpose](#11-purpose)
+  - [1.2 Scope](#12-scope)
+  - [1.3 Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+  - [1.4 References](#14-references)
+  - [1.5 Overview](#15-overview)
+- [2. Overall Description](#2-overall-description)
+- [3. Specific Requirements](#3-specific-requirements)
+  - [3.1 Functionality](#31-functionality)
+    - [3.1.1 Trend Board](#311-trend-board)
+    - [3.1.2 Personal Dashboard](#312-personal-dashboard)
+    - [3.1.3 Search for Topics and Hashtags](#313-search-for-topics-and-hashtags)
+    - [3.1.4 Connect to supported Social Media Network Accounts](#314-connect-to-supported-social-media-network-accounts)
+    - [3.1.5 Connect to Supported Social Networks](#315-connect-to-supported-social-networks)
+    - [3.1.6 Switch between different Views](#316-switch-between-different-views)
+  - [3.2 Usability](#32-usability)
+  - [3.3 Reliability](#33-reliability)
+    - [3.3.1 Availability](#331-availability)
+    - [3.3.2 Mean Time Between Failures](#332-mean-time-between-failures)
+    - [3.3.3 Mean Time To Repair](#333-mean-time-to-repair)
+    - [3.3.4 Accuracy](#334-accuracy)
+    - [3.3.5 Bugs](#335-bugs)
+  - [3.4 Performance](#34-performance)
+    - [3.4.1 Response Time](#341-response-time)
+    - [3.4.2 Throughput](#342-throughput)
+    - [3.4.3 Capacity](#343-capacity)
+    - [3.4.4 Degradation Modes](#344-degradation-modes)
+    - [3.4.5 Resource Utilization](#345-resource-utilization)
+  - [3.5 Supportability](#35-supportability)
+  - [3.6 Design Constrains](#36-design-constrains)
+  - [3.7 On-line User Documentation and Help System Requirements](#37-on-line-user-documentation-and-help-system-requirements)
+  - [3.8 Purchase Components](#38-purchase-components)
+  - [3.9 Interfaces](#39-interfaces)
+    - [3.9.1 User Interfaces](#391-user-interfaces)
+    - [3.9.2 Hardware Interfaces](#392-hardware-interfaces)
+    - [3.9.3 Software Interfaces](#393-software-interfaces)
+    - [3.9.4 Communications Interfaces](#394-communications-interfaces)
+  - [3.10 Licensing Requirements](#310-licensing-requirements)
+  - [3.11  Legal, Copyright, and Other Notes](#311--legal-copyright-and-other-notes)
+  - [3.12 Applicable Standards](#312-applicable-standards)
+- [4. Supporting Information](#4-supporting-information)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
 # 1. Introduction  
 ## 1.1 Purpose  
 This SRS describes the specifications for the social trend board – strebo. The document will provide an overview over the „Use Case Diagram“ and explains the used technologies.

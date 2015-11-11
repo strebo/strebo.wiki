@@ -2,7 +2,30 @@
 **Connect to Supported Social Media Network Accounts**  
 **Version 1.0**  
  
-# Use-Case Specification: Connect to Supported Social Media Network Accounts
+# Use-Case Specification: Connect to Supported Social Media Network Accounts  
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  
+
+- [Use-Case Specification: Connect to Supported Social Media Network Accounts](#use-case-specification-connect-to-supported-social-media-network-accounts)
+- [1. Connect to supported Social Media Network Accounts](#1-connect-to-supported-social-media-network-accounts)
+  - [1.1 Brief Description](#11-brief-description)
+- [2. Flow of Events](#2-flow-of-events)
+  - [2.1 Basic Flow](#21-basic-flow)
+  - [2.2 Alternative Flows](#22-alternative-flows)
+- [3. Special Requirements](#3-special-requirements)
+  - [3.1 Internet Access](#31-internet-access)
+  - [3.2 Avaialability of the social networks](#32-avaialability-of-the-social-networks)
+  - [3.3 Social Media Account](#33-social-media-account)
+  - [3.4 Functions of the APIs](#34-functions-of-the-apis)
+- [4. Preconditions](#4-preconditions)
+- [5. Postconditions](#5-postconditions)
+  - [5.1 Showing the trend board](#51-showing-the-trend-board)
+  - [5.2 Showing failure message](#52-showing-failure-message)
+- [6. Extension Points](#6-extension-points)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
   
 
 # 1. Connect to supported Social Media Network Accounts

@@ -1,8 +1,31 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Show Trends of Supported Networks**  
 Version 1.0  
-# Table of Contents  
 # Use-Case Specification: Show Trends of Supported Networks  
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  
+
+- [Use-Case Specification: Show Trends of Supported Networks](#use-case-specification-show-trends-of-supported-networks)
+- [1. Show Trends of Suported Networks](#1-show-trends-of-suported-networks)
+  - [1.1 Brief Description](#11-brief-description)
+- [2. Flow of Events](#2-flow-of-events)
+  - [2.1 Basic Flow](#21-basic-flow)
+  - [2.2 Alternative Flows](#22-alternative-flows)
+- [3. Special Requirements](#3-special-requirements)
+  - [3.1 Internet access](#31-internet-access)
+  - [3.2 Availability of the social networks](#32-availability-of-the-social-networks)
+  - [3.3 Functions of the APIs](#33-functions-of-the-apis)
+- [4. Preconditions](#4-preconditions)
+- [5. Postconditions](#5-postconditions)
+  - [5.1 Showing the trend board](#51-showing-the-trend-board)
+  - [5.2 Showing falure message](#52-showing-falure-message)
+- [6. Extension Points](#6-extension-points)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
 # 1. Show Trends of Suported Networks
 ## 1.1 Brief Description
 Show trends of supported networks is an important Use-Case, because it serve one of the main functions of strebo.  
