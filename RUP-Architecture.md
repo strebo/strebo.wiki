@@ -15,6 +15,12 @@
 ### 1.5 Overview
   
 ## 2. Architectural Representation
+
+We use Google's AngularJS as our MVC framework in the project. This MVC enables us to create a really flexible client side single page web application which fits perfectly in our vision of strebo, the social trend board, and of showing real time trends.
+
+Because of the requirement of real time capability and the fact we build a single page web application we decided to use a a client sided MVC framework. So we will provide only the data from our server that will be consumed by our client.
+
+![](http://fs5.directupload.net/images/151112/rog2rn42.png)
   
 ## 3. Architectural Goals and Constraints
   
@@ -38,7 +44,9 @@
   
 ### 8.2 Layers
   
-## 9. Data View (optional)
+## 9. Data View
+
+At the moment it isn't necessary to persist data. Our core Use Cases only need real time data from social networks, so there is no need to save data. But it is possible that we will implement later some Use Cases that need, maybe we will add (perhaps only preventively) a database later on.
   
 ## 10. Size and Performance
   
