@@ -1,5 +1,5 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
-**Software Architecture Document**
+**Software Architecture Document**  
 **Version 1.0**
 # Software Architecture Document
 ##  1. Introduction
