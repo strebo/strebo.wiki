@@ -1,13 +1,12 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)
 **Software Requirements Specification**  
-**Version 1.3**
-
+**Version 1.3**  
 # Software Requirements Specification  
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  
 
-- [Software Requirements Specification](#software-requirements-specification)
 - [1. Introduction](#1-introduction)
   - [1.1 Purpose](#11-purpose)
   - [1.2 Scope](#12-scope)

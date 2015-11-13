@@ -7,7 +7,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  
 
-- [Use-Case Specification: Show Trends of Supported Networks](#use-case-specification-show-trends-of-supported-networks)
 - [1. Show Trends of Suported Networks](#1-show-trends-of-suported-networks)
   - [1.1 Brief Description](#11-brief-description)
 - [2. Flow of Events](#2-flow-of-events)
