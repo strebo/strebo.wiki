@@ -51,13 +51,13 @@ The rest of this document contains information about the used framework, and the
   
 ## 2. Architectural Representation
 
+## 3. Architectural Goals and Constraints
+
 We use Google's AngularJS as our MVC framework in the project. This MVC enables us to create a really flexible client side single page web application which fits perfectly in our vision of strebo, the social trend board, and of showing real time trends.
 
 Because of the requirement of real time capability and the fact we build a single page web application we decided to use a a client sided MVC framework. So we will provide only the data from our server that will be consumed by our client.
 
 ![](http://fs5.directupload.net/images/151112/rog2rn42.png)
-  
-## 3. Architectural Goals and Constraints
   
 ## 4. Use-Case View
   
