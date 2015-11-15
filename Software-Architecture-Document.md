@@ -39,6 +39,9 @@ This document provides information about how the architecture of strebo is build
 ### 1.3 Definitions, Acronyms, and Abbreviations
 SAD
 * Software Architecture Document
+
+MVC
+* Model View Controller
   
 ### 1.4 References
 to be determined
