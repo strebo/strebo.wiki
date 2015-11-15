@@ -77,7 +77,20 @@ Because of the requirement of real time capability and the fact we build a singl
 ![Server](http://fs5.directupload.net/images/151115/vl5ijxvb.png)
   
 ### 5.2 Architecturally Significant Design Packages
-(tbd)
+
+#### 5.2.1 Model
+
+The Model classes of our application are located on serverside. These PHP-Classes can be found below:
+(http://fs5.directupload.net/images/151115/vl5ijxvb.png)
+
+#### 5.2.2 View
+
+The View components of our application are located on Clientside and are build with HTML. They can't be shown in a class diagram.
+
+#### 5.2.3 Controller
+
+The Controller part of our application is build with AngularJs. The contained classes can be found in the graphic below:
+(http://fs5.directupload.net/images/151115/3kh4xsnl.png)
   
 ## 6. Process View
 
@@ -85,7 +98,12 @@ Because of the requirement of real time capability and the fact we build a singl
   
 ## 7. Deployment View
 
-(tbd)
+As you can see at the graphic of section 5.1 the model of our application is deployed on serverside. This part of our application includes the several classes which are necsessary to interact with the social networks and to be able to retrieve the requested data for further use.
+For our project we use a vserver running ubuntu.
+
+Our view and control parts are located on clientside. The control part of our application obtains the necessary data for the single Use-Cases from the server, which afterwards will be displayed to the user through the users internetbrowser.
+
+The connection between Server and Clients will be build by websockets.
   
 ## 8. Implementation View
   
