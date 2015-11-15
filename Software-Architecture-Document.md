@@ -52,7 +52,7 @@ The rest of this document contains information about the used framework, and the
   
 ## 2. Architectural Representation
 
-The project strebo will use the MVC-principles.
+Our project 'strebo' will follow the MVC principles.
 
 ## 3. Architectural Goals and Constraints
 
