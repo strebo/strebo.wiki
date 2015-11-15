@@ -60,6 +60,8 @@ Because of the requirement of real time capability and the fact we build a singl
 ## 5. Logical View
   
 ### 5.1 Overview
+
+![](http://fs5.directupload.net/images/151115/79vbwd33.png)
   
 ### 5.2 Architecturally Significant Design Packages
   
