@@ -81,7 +81,7 @@ Because of the requirement of real time capability and the fact we build a singl
 #### 5.2.1 Model
 
 The Model classes of our application are located on serverside. These PHP-Classes can be found below:
-[](http://fs5.directupload.net/images/151115/vl5ijxvb.png)
+![](http://fs5.directupload.net/images/151115/vl5ijxvb.png)
 
 #### 5.2.2 View
 
@@ -90,7 +90,7 @@ The View components of our application are located on Clientside and are build w
 #### 5.2.3 Controller
 
 The Controller part of our application is build with AngularJs. The contained classes can be found in the graphic below:
-[](http://fs5.directupload.net/images/151115/3kh4xsnl.png)
+![](http://fs5.directupload.net/images/151115/3kh4xsnl.png)
   
 ## 6. Process View
 
