@@ -44,7 +44,8 @@ MVC
 * Model View Controller
   
 ### 1.4 References
-to be determined
+
+(tbd)
   
 ### 1.5 Overview
 The rest of this document contains information about the used framework, and the architectural goals that shall be reached.
