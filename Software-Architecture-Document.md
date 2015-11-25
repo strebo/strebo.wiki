@@ -72,7 +72,7 @@ Because of the requirement of real time capability and the fact we build a singl
 
 **Client**
 
-![Client](http://fs5.directupload.net/images/151115/79vbwd33.png)
+![Client](http://fs5.directupload.net/images/151125/erza9spi.png)
 
 **Server**
 
