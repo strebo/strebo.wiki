@@ -13,13 +13,8 @@
   - [2.1 Basic Flow](#21-basic-flow)
   - [2.2 Alternative Flows](#22-alternative-flows)
 - [3. Special Requirements](#3-special-requirements)
-  - [3.1 Internet access](#31-internet-access)
-  - [3.2 Availability of the social networks](#32-availability-of-the-social-networks)
-  - [3.3 Functions of the APIs](#33-functions-of-the-apis)
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
-  - [5.1 Showing the trend board](#51-showing-the-trend-board)
-  - [5.2 Showing falure message](#52-showing-falure-message)
 - [6. Extension Points](#6-extension-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
