@@ -22,7 +22,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
-## 1. Show Trends of Suported Networks
+## 1. Switch between different Views
 ### 1.1 Brief Description
 Switch between different Views provides the user the ability to look at the posts of the social networks in his prefered view.
 ## 2. Flow of Events
