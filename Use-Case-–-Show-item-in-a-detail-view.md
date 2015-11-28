@@ -13,9 +13,6 @@
   - [2.1 Basic Flow](#21-basic-flow)
   - [2.2 Alternative Flows](#22-alternative-flows)
 - [3. Special Requirements](#3-special-requirements)
-  - [3.1 Internet access](#31-internet-access)
-  - [3.2 Availability of the social networks](#32-availability-of-the-social-networks)
-  - [3.3 Functions of the APIs](#33-functions-of-the-apis)
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
 - [6. Extension Points](#6-extension-points)
@@ -39,9 +36,6 @@ Figure 2.1.1
 
 ![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-3_Activity_Diagram.png)  
 Figure 2.1.2
-  
-![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-3_feature_screenshot.PNG)  
-Feature File  
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
