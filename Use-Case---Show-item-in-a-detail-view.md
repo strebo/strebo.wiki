@@ -29,14 +29,18 @@ Show item in a detail view gives the user the ability to get more information ab
 ## 2. Flow of Events
 ### 2.1 Basic Flow
 The use case starts with the user interacting with the website by clicking on a selected post.  
-This interaction is the trigger for the system to open the specific post in a popup window and to show all of its details, which are partially reduced in the previous view.  
+This interaction is the trigger for the system to open the specific post in a popup window and to show all of its details (shown in figure 2.1.1), which are partially reduced in the previous view.  
 The user is able to close the popup window by clicking anywhere outside the popup window.
-The graphical description of this use case can be found in figure 2.1.1    
+The graphical description of this use case can be found in figure 2.1.2    
 
-![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-1_Activity_Diagram.png)  
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-3_Mockup.png)  
 Figure 2.1.1
+
+
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-3_Activity_Diagram.png)  
+Figure 2.1.2
   
-![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-1_feature_screenshot.PNG)  
+![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-3_feature_screenshot.PNG)  
 Feature File  
   
 ### 2.2 Alternative Flows
