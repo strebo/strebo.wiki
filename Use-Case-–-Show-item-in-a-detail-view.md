@@ -33,7 +33,6 @@ The graphical description of this use case can be found in figure 2.1.2
 ![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-3_Mockup.png)  
 Figure 2.1.1
 
-
 ![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-3_Activity_Diagram.png)  
 Figure 2.1.2
   
@@ -44,6 +43,6 @@ To be determined
 ## 4. Preconditions
 The application already has to be connected to the single social networks, has got the trends of the single networks as well as embedded them in to the Trend-Board.  
 ## 5. Postconditions
-To be determined  
+After this Use-Case the application shows the user all relevant information and details about the selected item.  
 ## 6. Extension Points
 to be determined
