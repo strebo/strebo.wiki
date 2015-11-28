@@ -23,7 +23,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
-## 1. Show Trends of Suported Networks
+## 1. Show item in a detail view
 ### 1.1 Brief Description
 Show item in a detail view gives the user the ability to get more information about a selected post. In the detail view, the posted media as well as the posted text and hastags are shown in it's full size.
 ## 2. Flow of Events
