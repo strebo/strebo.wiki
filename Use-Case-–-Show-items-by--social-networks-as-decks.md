@@ -1,0 +1,47 @@
+![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
+**Show items by social networks as decks**  
+**Version 1.0**  
+# Use-Case Specification: Show items by social networks as decks  
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  
+
+- [1. Show items by social networks as decks](#1-show-items-by-social-networks-as-decks)
+  - [1.1 Brief Description](#11-brief-description)
+- [2. Flow of Events](#2-flow-of-events)
+  - [2.1 Basic Flow](#21-basic-flow)
+  - [2.2 Alternative Flows](#22-alternative-flows)
+- [3. Special Requirements](#3-special-requirements)
+- [4. Preconditions](#4-preconditions)
+- [5. Postconditions](#5-postconditions)
+- [6. Extension Points](#6-extension-points)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
+## 1. Show items by social networks as decks
+### 1.1 Brief Description
+Show items by social networks as decks enables the user to consume the contents of the single social networks in a modern and clear way.
+## 2. Flow of Events
+### 2.1 Basic Flow
+The use case starts with the user interacting with the website by pressing the button in the upper right corner. A mockup of the said button as well as of the website containing the trend board in the deck view can be found in figure 2.1.1.  
+This interaction is the trigger for the system to sort the received items of the networks and to create the single decks for every single item.
+The graphical description of this use case can be found in figure 2.1.2  
+  
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Mockup.png)  
+Figure 2.1.1  
+
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Activity_Diagram.png)  
+Figure 2.1.2
+  
+### 2.2 Alternative Flows
+No alternative flows determined  
+## 3. Special Requirements
+To be determined
+## 4. Preconditions
+The application already has to be connected to the single social networks and has got the trends of the single networks.  
+## 5. Postconditions
+After this use case the system is showing the user the trend board in the deck view.  
+## 6. Extension Points
+to be determined
