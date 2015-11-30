@@ -30,7 +30,7 @@ The use case starts with the user interacting with the website by pressing the b
 This interaction is the trigger for the system to sort the received items of the networks and to create the feed with all trending postings.
 The graphical description of this use case can be found in figure 2.1.2  
   
-![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-4_Mockup.png)  
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Mockup.png)  
 Figure 2.1.1  
 
 ![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Activity_Diagram.png)  
