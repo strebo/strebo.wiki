@@ -22,11 +22,11 @@
 
 ## 1. Show items by social networks as decks
 ### 1.1 Brief Description
-Show items by social networks as decks enables the user to consume the contents of the single social networks in a modern and clear way.
+Show items by social networks as decks enables the user to consume the contents of the single social networks in a ordered and clear way sorted by social networks to get a good overview.
 ## 2. Flow of Events
 ### 2.1 Basic Flow
 The use case starts with the user interacting with the website by pressing the button in the upper right corner. A mockup of the said button as well as of the website containing the trend board in the deck view can be found in figure 2.1.1.  
-This interaction is the trigger for the system to sort the received items of the networks and to create the single decks for every single item.
+This interaction is the trigger for the system to sort the received items of the networks and to create a single deck for every social network containing the accordingly items.
 The graphical description of this use case can be found in figure 2.1.2  
   
 ![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Mockup.png)  
