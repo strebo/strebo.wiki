@@ -22,17 +22,18 @@
 
 ## 1. Show items as feed
 ### 1.1 Brief Description
-Show items as feed enables the user to consume the contents of the single social networks in an ordered and clear way.
+Show items as feed enables the user to consume the contents of the social networks in a modern and clear way. It provides the possibility to get content of different social networks by relevance at a glance.
+
 ## 2. Flow of Events
 ### 2.1 Basic Flow
 The use case starts with the user interacting with the website by pressing the button in the upper right corner. A mockup of the said button as well as of the website containing the trend board in the feed view can be found in figure 2.1.1.  
-This interaction is the trigger for the system to sort the received items of the networks and to create a single view for every social network containing the accordingly items.
+This interaction is the trigger for the system to sort the received items of the networks and to create the feed with all trending postings.
 The graphical description of this use case can be found in figure 2.1.2  
   
 ![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-4_Mockup.png)  
 Figure 2.1.1  
 
-![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-4_Activity_Diagram.png)  
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Activity_Diagram.png)  
 Figure 2.1.2
   
 ### 2.2 Alternative Flows
