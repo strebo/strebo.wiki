@@ -32,7 +32,7 @@ The graphical description of this use case can be found in figure 2.1.2
 ![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Mockup.png)  
 Figure 2.1.1  
 
-![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Activity_Diagram.png)  
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-4_Activity_Diagram.png)  
 Figure 2.1.2
   
 ### 2.2 Alternative Flows
