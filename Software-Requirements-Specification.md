@@ -21,7 +21,8 @@
     - [3.1.3 Search for Topics and Hashtags](#313-search-for-topics-and-hashtags)
     - [3.1.4 Connect to supported Social Media Network Accounts](#314-connect-to-supported-social-media-network-accounts)
     - [3.1.5 Connect to Supported Social Networks](#315-connect-to-supported-social-networks)
-    - [3.1.6 Switch between different Views](#316-switch-between-different-views)
+    - [3.1.6 Views](#316-views)
+    - [3.1.7 Statistics](#317-statistics)
   - [3.2 Usability](#32-usability)
   - [3.3 Reliability](#33-reliability)
     - [3.3.1 Availability](#331-availability)
@@ -73,7 +74,8 @@ Social Media Network
 ### 1.4 References  
 [Wordpress](https://strebo.wordpress.com/)  
 [GitHub](https://github.com/strebo/strebo)  
-[Heroku-Web-App](http://strebo.herokuapp.com/)
+[Heroku-Web-App](http://strebo.herokuapp.com/)  
+[strebo](http://www.strebo.net/)
 
 ### 1.5 Overview  
 First, this document will provide an overall description. After that the requirements will be specified and at the end there will be supporting information.
@@ -101,8 +103,6 @@ The Trend Board is one main function that is provided by strebo, accessible by e
 * Show trends of supported networks
   * Recent posts and upcoming trends of the networks supported by strebo
   * More information about this use case can be found at [UC-1](https://github.com/strebo/strebo/wiki/UC-1).
-* Show statistics about trends etc.
-  * Statistics like number of tweets with a specific hashtag in the last 30 minutes, topics that are talked about for over 48 hours
 * Show trends depending on specified factors
   * e.g. age of the content creators, gender, ...
 * Show trends depending on areas/countries
@@ -116,9 +116,6 @@ The Personal Dashboard is only available after the user connects to one ore more
   
 * Show Newsfeed of your networks
   * Display the recent posts from the connected Social Networks
-* personal statistics and recommendations
-  * Statistics like posts per hour
-  * Suggested posts according to likes and own posts
 
 #### 3.1.3 Search for Topics and Hashtags  
 Search for specific posts and news in the supported Social Networks. Does not require the user to be connected with Social Media Networks.
@@ -139,13 +136,37 @@ The following Social Media Networks are planned:
 * Connect to Instagram
 * Connect to Tumblr
 * Connect to Facebook
+* Connect to SoundCloud
 * Connect to other Social Networks  
   
 The use case "Connect to other Social Networks" is a placeholder for more Social Networks that might be supported in the future.
 
-#### 3.1.6 Switch between different Views  
+#### 3.1.6 Views  
 There will be different Views available. With "View" is meant how the recent trends and posts are displayed on the screen.  
-The user will be able to change between the provided Views.
+The user will be able to change between the provided Views.  
+The following features are planned for the Views:
+* Switch between different Views
+  * The user will be able to switch between the different available Views
+* Show item in a detail view
+  * There will be a detail view when you click on a single post
+  * Shows all available information about the post
+* Show items as feed (Feed-View)
+  * the Feed-View displays all posts from all Networks on one page
+  * either shuffled or sorted (eg. by time, likes, ...)
+* Show items by social networks as decks (Deck-View)
+  * Each network has its own "Deck" to display the posts
+* Drag'n'Drop the deck view items
+  * the possibility for the user to arrange the decks
+
+#### 3.1.7 Statistics
+* Show general strebo statistics
+  * eg. users per day
+* Show Personal Recommendations
+  * Suggested posts according to likes and own posts
+* Show Statistics about Trends etc.
+  * Statistics like number of tweets with a specific hashtag in the last 30 minutes, topics that are talked about for over 48 hours
+* Show Personal Statistics
+  * Statistics like posts per hour
 
 ### 3.2 Usability  
 strebo aims to be easy understandable, so that there is only a small demand for a tutorial.  

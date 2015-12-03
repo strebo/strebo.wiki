@@ -7,7 +7,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  
 
-- [1. Switch between different Views](#1-switch-between different Views)
+- [1. Switch between different Views](#1-switch-between-different-views)
   - [1.1 Brief Description](#11-brief-description)
 - [2. Flow of Events](#2-flow-of-events)
   - [2.1 Basic Flow](#21-basic-flow)
@@ -15,8 +15,8 @@
 - [3. Special Requirements](#3-special-requirements)
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
-  - [5.1 Showing Trend Board as deck view](#51-showing-trend-board-as-deck-view)
-  - [5.2 Showing Trend Board as feed view](#52-showing-trend-board-as-feed-view)
+  - [5.1 Showing the trend board as deck view](#51-showing-the-trend-board-as-deck-view)
+  - [5.2 Showing the trend board as feed view](#52-showing-the-trend-board-as-feed-view)
 - [6. Extension Points](#6-extension-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
