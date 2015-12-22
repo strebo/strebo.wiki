@@ -145,15 +145,15 @@ The use case "Connect to other Social Networks" is a placeholder for more Social
 There will be different Views available. With "View" is meant how the recent trends and posts are displayed on the screen.  
 The user will be able to change between the provided Views.  
 The following features are planned for the Views:
-* Switch between different Views
+* [Switch between different Views](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Switch-between-different-Views)
   * The user will be able to switch between the different available Views
-* Show item in a detail view
+* [Show item in a detail view](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-item-in-a-detail-view)
   * There will be a detail view when you click on a single post
   * Shows all available information about the post
-* Show items as feed (Feed-View)
+* [Show items as feed (Feed-View)](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-items-as-feed)
   * the Feed-View displays all posts from all Networks on one page
   * either shuffled or sorted (eg. by time, likes, ...)
-* Show items by social networks as decks (Deck-View)
+* [Show items by social networks as decks (Deck-View)](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-items-by--social-networks-as-decks)
   * Each network has its own "Deck" to display the posts
 * Drag'n'Drop the deck view items
   * the possibility for the user to arrange the decks
