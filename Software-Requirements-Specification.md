@@ -76,6 +76,8 @@ Social Media Network
 [GitHub](https://github.com/strebo/strebo)  
 [Heroku-Web-App](http://strebo.herokuapp.com/)  
 [strebo](http://www.strebo.net/)
+[Scrum Board](http://jira.it.dh-karlsruhe.de:8080/secure/RapidBoard.jspa?rapidView=9&projectKey=STREB&view=planning.nodetail)
+[Gantt Chart](https://github.com/strebo/strebo/blob/master/documentation/Strebo_GanttChart.pdf)
 
 ### 1.5 Overview  
 First, this document will provide an overall description. After that the requirements will be specified and at the end there will be supporting information.
