@@ -29,10 +29,16 @@ Switch between different Views provides the user the ability to look at the post
 ### 2.1 Basic Flow
 The use case starts with the user interacting with the website by clicking the change view button in the upper right corner.  
 This interaction is the trigger for the system to either sort the posts by the single social networks and to create the single feeds for the networks or to shuffle all avaiable posts and create the single decks for every post.
-The graphical description of this use case can be found in figure 2.1.1  
+The graphical description of this use case can be found in figure 2.1.3
 
-![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-6_Activity_Diagram.png)  
-Figure 2.1.1
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-4_Mockup.png)  
+Figure 2.1.1 (see button in upper right)  
+
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-5_Mockup.png)  
+Figure 2.1.2 (see button in upper right) 
+
+![Figure 2.1.3](https://github.com/strebo/strebo/blob/master/documentation/UC-6_Activity_Diagram.png)  
+Figure 2.1.3
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
