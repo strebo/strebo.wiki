@@ -1,7 +1,7 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Show Trends depending on Areas/Countries**  
 **Version 1.0**  
-# Use-Case Specification: Show Trends depending on Areas/Countries  
+# Use Case Specification: Show Trends depending on Areas/Countries  
 
 ## 1. Search for Topics and Hashtags
 ### 1.1 Brief Description
