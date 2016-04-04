@@ -5,7 +5,7 @@
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+**Table of Contents**
 
 - [Use Case Specification: Connect to the Supported Social Networks](#use-case-specification-connect-to-the-supported-social-networks)
   - [1. Connect to the Supported Social Networks](#1-connect-to-the-supported-social-networks)
