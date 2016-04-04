@@ -1,5 +1,6 @@
 ### [Software Requirements Specification](https://github.com/strebo/strebo/wiki/Software-Requirements-Specification)  
-### [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)  
+### [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)
+### [Risk Management](https://github.com/strebo/strebo/wiki/Risk-Management  )
 ### Use-Cases:  
 #### Semester 1:
 ##### [Connect to the Supported Social Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-the-Supported-Social-Networks)
@@ -15,3 +16,5 @@
 ##### [Drag'n'Drop the deck view items](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Drag'n'Drop-the-deck-view-items)
 ##### [Show Trends depending on Areas/Countries](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Trends-depending-on-Areas-Countries)
 ##### [Connect to the Supported Social Network Accounts](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-Supported-Social-Media-Network-Accounts)
+### Miscellaneous:
+##### [Use Case Effort Estimation](https://github.com/strebo/strebo/wiki/Use-Case-Effort-Estimation)
