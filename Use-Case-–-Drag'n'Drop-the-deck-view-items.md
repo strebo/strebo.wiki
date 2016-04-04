@@ -3,6 +3,24 @@
 **Version 1.0**  
 # Use Case Specification: Drag'n'Drop the deck view items  
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  
+
+- [Use Case Specification: Drag'n'Drop the deck view items](#use-case-specification-dragndrop-the-deck-view-items)
+  - [1. Drag'n'Drop the deck view items](#1-dragndrop-the-deck-view-items)
+    - [1.1 Brief Description](#11-brief-description)
+  - [2. Flow of Events](#2-flow-of-events)
+    - [2.1 Basic Flow](#21-basic-flow)
+    - [2.2 Alternative Flows](#22-alternative-flows)
+  - [3. Special Requirements](#3-special-requirements)
+  - [4. Preconditions](#4-preconditions)
+  - [5. Postconditions](#5-postconditions)
+  - [6. Extension Points](#6-extension-points)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
 ## 1. Drag'n'Drop the deck view items
 ### 1.1 Brief Description
 To be determined
