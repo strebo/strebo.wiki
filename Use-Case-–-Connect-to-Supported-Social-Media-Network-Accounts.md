@@ -1,7 +1,7 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Connect to Supported Social Media Network Accounts**  
 **Version 1.0**  
-# Use-Case Specification: Connect to Supported Social Media Network Accounts  
+# Use Case Specification: Connect to Supported Social Media Network Accounts  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
