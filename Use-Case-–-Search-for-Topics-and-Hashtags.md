@@ -1,7 +1,7 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Search for Topics and Hashtags**  
 **Version 1.0**  
-# Use-Case Specification: Search for Topics and Hashtags  
+# Use Case Specification: Search for Topics and Hashtags  
 
 ## 1. Search for Topics and Hashtags
 ### 1.1 Brief Description
