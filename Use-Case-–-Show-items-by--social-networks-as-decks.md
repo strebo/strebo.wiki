@@ -1,7 +1,7 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Show items by social networks as decks**  
 **Version 1.0**  
-# Use-Case Specification: Show items by social networks as decks  
+# Use Case Specification: Show items by social networks as decks  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
