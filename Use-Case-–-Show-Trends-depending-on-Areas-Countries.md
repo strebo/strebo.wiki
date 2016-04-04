@@ -3,7 +3,7 @@
 **Version 1.0**  
 # Use Case Specification: Show Trends depending on Areas/Countries  
 
-## 1. Search for Topics and Hashtags
+## 1. Show Trends depending on Areas/Countries
 ### 1.1 Brief Description
 To be determined
 
