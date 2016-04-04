@@ -1,7 +1,7 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Drag'n'Drop the deck view items**  
 **Version 1.0**  
-# Use-Case Specification: Drag'n'Drop the deck view items  
+# Use Case Specification: Drag'n'Drop the deck view items  
 
 ## 1. Drag'n'Drop the deck view items
 ### 1.1 Brief Description
