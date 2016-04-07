@@ -22,7 +22,7 @@
 
 ## 1. Search for Topics and Hashtags
 ### 1.1 Brief Description
-To be determined
+Searching for Topics and Hashtags gives the user the ability to search for information and posts about any topic, trend or hashtag. The retrieved posts will be displayed for the user in the different strebo views (deck view, feed view, detail view).
 
 ## 2. Flow of Events
 ### 2.1 Basic Flow
@@ -33,8 +33,8 @@ No alternative flows determined
 ## 3. Special Requirements
 To be determined
 ## 4. Preconditions
-To be determined
+There are no precondition but the user has to be on the loaded website. The he has the possibility to click on the search button and type in the search query.
 ## 5. Postconditions
-To be determined
+After the execution the application shows the user the relevant posts to a specific topic.
 ## 6. Extension Points
 to be determined
