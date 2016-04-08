@@ -48,7 +48,7 @@ No alternative flows determined
 ## 3. Special Requirements
 To be determined
 ## 4. Preconditions
-The precondition is dependent of the social network. In most cases the precondition is that there is an API available, even better if there is a framework to use. Sometimes there is also an user in that specific social network set as requirement. In other cases there could be web scraping an option or the analysis of some files or the of the RSS feed.
+The precondition is dependent of the social network. In most cases the precondition is that there is an API available, even better if there is a framework to use. Sometimes there is also an user in that specific social network set as requirement. In other cases there could be web scraping considered as an option or the analysis of files or the RSS feed.
 ## 5. Postconditions
 To be determined
 ## 6. Extension Points
