@@ -22,7 +22,22 @@
 
 ## 1. Connect to the Supported Social Networks
 ### 1.1 Brief Description
-To be determined
+This use case is something like a placeholder for or collection of several use cases that are very similar on a functional level. But they are considered as own use cases because they are very different on the implementation level. We are talking about the connection to social networks which have really divergent APIs.
+
+Implemented are the following connections:
+* Instagram
+* Twitter
+* SoundCloud
+* YouTube
+
+Other possible connections are:
+* Reddit
+* Facebook
+* Wikipedia
+* Google
+* Flickr
+* GitHub
+* ...   
 
 ## 2. Flow of Events
 ### 2.1 Basic Flow
@@ -33,7 +48,7 @@ No alternative flows determined
 ## 3. Special Requirements
 To be determined
 ## 4. Preconditions
-To be determined
+The precondition is dependent of the social network. In most cases the precondition is that there is an API available, even better if there is a framework to use. Sometimes there is also an user in that specific social network set as requirement. In other cases there could be web scraping an option or the analysis of some files or the of the RSS feed.
 ## 5. Postconditions
 To be determined
 ## 6. Extension Points
