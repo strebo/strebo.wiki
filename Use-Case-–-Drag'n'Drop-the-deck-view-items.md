@@ -27,6 +27,12 @@ Drag'n'Drop the deck view items gives the user the ability to sort the Networks 
 ## 2. Flow of Events
 ### 2.1 Basic Flow
 The use case starts with the user interacting with the website by clicking on the "Switch to deck view" button. When the deck view is shown, the user can drag and drop the deck views according to his likes.
+
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Drag'n'Drop_the_deck_view_items_Mockup.png)  
+Figure 2.1.1
+
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-Drag'n'Drop_the_deck_view_items_Activity_Diagram.png)  
+Figure 2.1.2
 ### 2.2 Alternative Flows
 No alternative flows determined  
 ## 3. Special Requirements
