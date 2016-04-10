@@ -27,6 +27,12 @@ Show Trends depending on Areas/Countries gives the user the ability to select fr
 ## 2. Flow of Events
 ### 2.1 Basic Flow
 The use case starts with the user selecting an implemented location. This triggers the system to display only posts from the selected location.
+
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_depending_on_Areas_Countries_Mockup.png)  
+Figure 2.1.1
+
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_depending_on_Areas_Countries_Activity_Diagram.png)  
+Figure 2.1.2
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
