@@ -22,19 +22,19 @@
 
 ## 1. Show Trends depending on Areas/Countries
 ### 1.1 Brief Description
-To be determined
+Show Trends depending on Areas/Countries gives the user the ability to select from which Area/Country the displayed posts should be, eg Germany or Worldwide.
 
 ## 2. Flow of Events
 ### 2.1 Basic Flow
-To be determined
+The use case starts with the user selecting an implemented location. This triggers the system to display only posts from the selected location.
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
 ## 3. Special Requirements
-To be determined
+The user needs to use a supported browser.
 ## 4. Preconditions
-To be determined
+Strebo needs to be connected to the Social Networks.
 ## 5. Postconditions
-To be determined
+There are no postconditions.
 ## 6. Extension Points
 to be determined
