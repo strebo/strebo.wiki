@@ -30,11 +30,14 @@ This interaction is the trigger for the system to open the specific post in a po
 The user is able to close the popup window by clicking anywhere outside the popup window.
 The graphical description of this use case can be found in figure 2.1.2    
 
-![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-3_Mockup.png)  
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_item_detail_view_Mockup.png)  
 Figure 2.1.1
 
-![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-3_Activity_Diagram.png)  
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_item_detail_view_Activity_Diagram.png)  
 Figure 2.1.2
+
+![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_item_detail_view_feature_screenshot.png)  
+Feature File
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
