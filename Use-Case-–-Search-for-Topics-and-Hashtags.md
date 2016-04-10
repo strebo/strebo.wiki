@@ -27,6 +27,12 @@ Searching for Topics and Hashtags gives the user the ability to search for infor
 ## 2. Flow of Events
 ### 2.1 Basic Flow
 To be determined
+
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Search_for_topics_and_hashtags_Mockup.png)  
+Figure 2.1.1
+
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-Search_for_topics_and_hashtags_Activity_Diagram.png)  
+Figure 2.1.2
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
