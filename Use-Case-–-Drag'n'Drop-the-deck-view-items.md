@@ -23,19 +23,17 @@
 
 ## 1. Drag'n'Drop the deck view items
 ### 1.1 Brief Description
-To be determined
-
+Drag'n'Drop the deck view items gives the user the ability to sort the Networks on the deck view according to his likes.
 ## 2. Flow of Events
 ### 2.1 Basic Flow
-To be determined
-  
+The use case starts with the user interacting with the website by clicking on the "Switch to deck view" button. When the deck view is shown, the user can drag and drop the deck views according to his likes.
 ### 2.2 Alternative Flows
 No alternative flows determined  
 ## 3. Special Requirements
-To be determined
+The user has to use a supported browser.
 ## 4. Preconditions
-To be determined
+The deck view has to be implemented.
 ## 5. Postconditions
-To be determined
+There are no postconditions.
 ## 6. Extension Points
 to be determined
