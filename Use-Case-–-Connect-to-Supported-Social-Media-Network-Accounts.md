@@ -33,14 +33,14 @@ To make a personal dashboard with personal relevant content for the user availab
 ### 2.1 Basic Flow
 The use case starts with a click on a social media network in the social media bar in the bottom of the page. If the user is already connected to the network it happens nothing. If not it popups a login page of the corresponding network. Maybe the user have to input his login credentials and accept that strebo get access to personal information of this account. If the login procedure was successful the personal dashboard will be available and the user can see that he is connected to this special social media network in the 'connector bar'.  
 
-![MockUp_1](https://github.com/strebo/strebo/blob/master/documentation/UC-2_Mockup_connect_Network_accounts%20I.png)  
-![MockUp_2](https://github.com/strebo/strebo/blob/master/documentation/UC-2_Mockup_Login_Popup.png)  
+![MockUp_1](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Mockup_connect_Network_accounts%20I.png)  
+![MockUp_2](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Mockup_Login_Popup.png)  
 Mockup  
 
-![Activity Diagram](https://github.com/strebo/strebo/blob/master/documentation/UC-2_Activity_Diagram.png)  
+![Activity Diagram](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Activity_Diagram.png)  
 Activity Diagram  
 
-![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-2_feature_screenshot.PNG)  
+![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_feature_screenshot.PNG)  
 Feature File  
   
 ### 2.2 Alternative Flows
