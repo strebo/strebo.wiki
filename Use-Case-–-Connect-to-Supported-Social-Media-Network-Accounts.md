@@ -37,7 +37,7 @@ The use case starts with a click on a social media network in the social media b
 ![MockUp_2](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Mockup_Login_Popup.png)  
 Mockup  
 
-![Activity Diagram](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Activity_Diagram.png)  
+![Activity Diagram](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_to_the_Supported_Social_Network_Accounts_Activity_Diagram.png)  
 Activity Diagram  
 
 ![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_feature_screenshot.PNG)  
