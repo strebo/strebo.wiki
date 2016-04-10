@@ -28,6 +28,12 @@ Show Newsfeed of your Networks gives the user the ability to view personal posts
 ## 2. Flow of Events
 ### 2.1 Basic Flow
 The use case starts with the user interacting with the website by clicking on the login button for one Social Network. This interaction for the system to open a login screen for the specified Network. When the user enters his login credentials, the system will connect to the Social Network, get the users Newsfeed and displays it on the users Personal Board.
+
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_Mockup_Trend_Board.png)  
+Figure 2.1.1
+
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Newsfeed_of_your_Networks_Activity_Diagram.png)  
+Figure 2.1.2
   
 ### 2.2 Alternative Flows
 The user is allready connected to one or more Social Networks on strebo. He can access his own Newsfeed by clicking on his Personal Board.  
