@@ -36,13 +36,13 @@ This interaction is the trigger for the system to connect to the single supporte
 After the successful connection process, the system automatically searches for the trending contents based on the single APIs and networks. The found posts, tweets etc. will then be embedded in to the trend board and so be made available for the user to look at.
 The graphical description of this use case can be found in figure 2.1.2  
   
-![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-1_Mockup_Trend_Board.png)  
+![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_Mockup_Trend_Board.png)  
 Figure 2.1.1  
 
-![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-1_Activity_Diagram.png)  
+![Figure 2.1.2](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_Activity_Diagram.png)  
 Figure 2.1.2
   
-![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-1_feature_screenshot.PNG)  
+![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_feature_screenshot.PNG)  
 Feature File  
   
 ### 2.2 Alternative Flows
