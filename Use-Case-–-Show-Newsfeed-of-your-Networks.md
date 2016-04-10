@@ -23,18 +23,18 @@
 
 ## 1. Show Newsfeed of your Networks
 ### 1.1 Brief Description
-To be determined
+Show Newsfeed of your Networks gives the user the ability to view personal posts and newsfeed on strebo.
 
 ## 2. Flow of Events
 ### 2.1 Basic Flow
-To be determined
+The use case starts with the user interacting with the website by clicking on the login button for one Social Network. This interaction for the system to open a login screen for the specified Network. When the user enters his login credentials, the system will connect to the Social Network, get the users Newsfeed and displays it on the users Personal Board.
   
 ### 2.2 Alternative Flows
-No alternative flows determined  
+The user is allready connected to one or more Social Networks on strebo. He can access his own Newsfeed by clicking on his Personal Board.  
 ## 3. Special Requirements
-To be determined
+The user needs an account for the Network he wants to connect to.
 ## 4. Preconditions
-To be determined
+The Social Networks need to provide an API for loging in and for retrieving personal posts.
 ## 5. Postconditions
 To be determined
 ## 6. Extension Points
