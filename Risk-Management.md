@@ -1,6 +1,6 @@
 | Risk Name | Risk Description | Risk Probability of Occurrence | Risk Impact | Risk Factor | Risk Mitigation | Person in Charge of Tracking |
 |----------|:-------------:|-----:|------:|------------:|------:| ------:| 
+| Time Management | Wrong Time Calculation / Ignore of Scheduleing | 0.4 | 0.8 | 0.32 | Use of scheduling tools, JIRA, Gantt-Charts, estimate needed time | everyone
 | API Changes |  Social Network Provider could change their API or completely shutdown it | 1.0 | 0.25 | 0.25 | Use API frameworks that update themeselves, implement many social networks so that the effect of the shutdown of one is not that critical  | Aram Parsegyan |
 | Server Failures / Server Changes | The server provider could change something on the server, could terminate the offer or there are many server failures and downtimes |    0.4 | 0.35 | 0.14 | Backup files on server and document configuration of it, Have an alternative server to use | David Schreck |
 | Student Drops Out | A student of the team could drop out of the study or miss many lectures because of illness etc.  | 0.1 | 0.8 | 0.08 | Intense documentation and work with the 'four-eyes' principle, review the coding of the other students, so that everyone understands what the others did  | Fabian Retkowski |
-| Time Management | Wrong time calculation/ignore of schedule | 0.4 | 0.8 | 0.32 | Use of scheduling tools, Jira, Gantt-Chart, estimate needed time | everyone
