@@ -1,4 +1,4 @@
-| Risk Name | Risk Description | Risk Probability of Occurrence | Risk Impact | Risk Factor | Risk Mitigation | Person in Charge of Tracking |
+| Risk Name | Risk Description | Risk Probability of Occurrence | Risk Impact (on grade) | Risk Factor | Risk Mitigation | Person in Charge of Tracking |
 |----------|:-------------:|-----:|------:|------------:|------:| ------:| 
 | Time Management | Overstepping important Dates and Deadlines / Wrong Time Calculation / Ignoring the Schedule | 0.4 | 0.8 | 0.32 | Use of scheduling tools, JIRA, Gantt-Charts, estimate needed time | everyone
 | API Changes |  Social Network Provider could change their API or completely shutdown it | 1.0 | 0.25 | 0.25 | Use API frameworks that update themeselves, implement many social networks so that the effect of the shutdown of one is not that critical  | Aram Parsegyan |
