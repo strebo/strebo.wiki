@@ -16,6 +16,7 @@
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
 - [6. Extension Points](#6-extension-points)
+- [7. Function Points](#7-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -49,3 +50,6 @@ The application already has to be connected to the single social networks, has g
 After this Use-Case the application shows the user all relevant information and details about the selected item.  
 ## 6. Extension Points
 to be determined
+## 7. Function Points
+![](http://fs5.directupload.net/images/160416/uqq95il5.png)
+This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
