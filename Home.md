@@ -18,3 +18,4 @@
 ##### [Connect to the Supported Social Network Accounts](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-Supported-Social-Media-Network-Accounts)
 ### Miscellaneous:
 ##### [Use Case Effort Estimation](https://github.com/strebo/strebo/wiki/Use-Case-Effort-Estimation)
+##### [Function Points – Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table)
