@@ -17,6 +17,8 @@
   - [4. Preconditions](#4-preconditions)
   - [5. Postconditions](#5-postconditions)
   - [6. Extension Points](#6-extension-points)
+  - [7. Function Points](#7-extension-points)
+
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
