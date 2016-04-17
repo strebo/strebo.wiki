@@ -7,18 +7,16 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Use Case Specification: Connect to the Supported Social Networks](#use-case-specification-connect-to-the-supported-social-networks)
-  - [1. Connect to the Supported Social Networks](#1-connect-to-the-supported-social-networks)
-    - [1.1 Brief Description](#11-brief-description)
-  - [2. Flow of Events](#2-flow-of-events)
-    - [2.1 Basic Flow](#21-basic-flow)
-    - [2.2 Alternative Flows](#22-alternative-flows)
-  - [3. Special Requirements](#3-special-requirements)
-  - [4. Preconditions](#4-preconditions)
-  - [5. Postconditions](#5-postconditions)
-  - [6. Extension Points](#6-extension-points)
-  - [7. Function Points](#7-extension-points)
-
+- [1. Connect to the Supported Social Networks](#1-connect-to-the-supported-social-networks)
+  - [1.1 Brief Description](#11-brief-description)
+- [2. Flow of Events](#2-flow-of-events)
+  - [2.1 Basic Flow](#21-basic-flow)
+  - [2.2 Alternative Flows](#22-alternative-flows)
+- [3. Special Requirements](#3-special-requirements)
+- [4. Preconditions](#4-preconditions)
+- [5. Postconditions](#5-postconditions)
+- [6. Extension Points](#6-extension-points)
+- [7. Function Points](#7-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

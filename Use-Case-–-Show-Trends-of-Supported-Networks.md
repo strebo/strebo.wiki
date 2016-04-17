@@ -21,6 +21,7 @@
   - [5.1 Showing the trend board](#51-showing-the-trend-board)
   - [5.2 Showing falure message](#52-showing-falure-message)
 - [6. Extension Points](#6-extension-points)
+- [7. Function Points](#7-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

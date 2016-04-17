@@ -18,6 +18,7 @@
   - [5.1 Showing the trend board as deck view](#51-showing-the-trend-board-as-deck-view)
   - [5.2 Showing the trend board as feed view](#52-showing-the-trend-board-as-feed-view)
 - [6. Extension Points](#6-extension-points)
+- [7. Function Points](#7-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
