@@ -58,4 +58,4 @@ After this use case the system is showing the user the trend board in the feed v
 to be determined
 ## 7. Function Points
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Switch_Views_%20Domain_Characteristic_Table.PNG)  
-This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
+This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
