@@ -56,3 +56,6 @@ After this use case the system is showing the user the trend board in the deck v
 After this use case the system is showing the user the trend board in the feed view if the trend board was shown before in the deck view.  
 ## 6. Extension Points
 to be determined
+## 7. Function Points
+![](https://github.com/strebo/strebo/blob/master/documentation/UC-Switch_Views_%20Domain_Characteristic_Table.PNG)  
+This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
