@@ -45,3 +45,6 @@ The Social Networks need to provide an API for loging in and for retrieving pers
 To be determined
 ## 6. Extension Points
 to be determined
+## 7. Function Points
+![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Newsfeed_of_your%20Networks_Domain_Characteristic_Table.PNG)  
+This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
