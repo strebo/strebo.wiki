@@ -64,3 +64,7 @@ If an error occurred within the process of the use case, depending of the occurr
 The process then is interrupted and has to be started again.  
 ## 6. Extension Points
 to be determined
+
+## 7. Function Points
+![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_Domain_Characteristic_Table.PNG)  
+This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
