@@ -68,4 +68,4 @@ to be determined
 ## 7. Function Points
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Function_Points.PNG)
 
-This results in 12.120000000000001 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
+This results in 12.120000000000001 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
