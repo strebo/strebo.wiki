@@ -60,4 +60,4 @@ To be determined
 to be determined
 ## 7. Function Points
 ![](http://fs5.directupload.net/images/160416/dshk72op.png)
-This results in 5.05 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
+This results in 5.05 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
