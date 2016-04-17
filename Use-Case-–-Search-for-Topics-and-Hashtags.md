@@ -44,3 +44,6 @@ There are no precondition but the user has to be on the loaded website. The he h
 After the execution the application shows the user the relevant posts to a specific topic.
 ## 6. Extension Points
 to be determined
+## 7. Function Points
+![](https://github.com/strebo/strebo/blob/master/documentation/UC-Search_for_topics_and_hashtags_Domain_Characteristic_Table.PNG)  
+This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
