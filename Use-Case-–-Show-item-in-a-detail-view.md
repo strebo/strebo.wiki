@@ -52,4 +52,4 @@ After this Use-Case the application shows the user all relevant information and 
 to be determined
 ## 7. Function Points
 ![](http://fs5.directupload.net/images/160416/uqq95il5.png)
-This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
+This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
