@@ -22,6 +22,7 @@
   - [5.1 Showing the trend board](#51-showing-the-trend-board)
   - [5.2 Showing failure message](#52-showing-failure-message)
 - [6. Extension Points](#6-extension-points)
+- [7. Function Points](#7-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
   
@@ -64,3 +65,7 @@ If an error occurred within the process of the use case, depending of the occuri
 The process then is interrupted and has to be started again.  
 ## 6. Extension Points
 to be determined
+## 7. Function Points
+![](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Function_Points.PNG)
+
+This results in 12.120000000000001 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP:-Complexity-Adjustment-Table).
