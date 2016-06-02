@@ -3,18 +3,16 @@
 **Version 1.0**  
 # Test Plan
 
-// table of content -- tbd
-
 <Iteration/ Master> Test Plan
 ##	Introduction
 ###	Purpose
 The purpose of the Iteration Test Plan is to gather all of the information necessary to plan and control the test effort for a given iteration. It describes the approach to testing the software, and is the top-level plan generated and used by managers to direct the test effort.
 This Test Plan for the <Project Name> supports the following objectives:
-•	[Identifies the items that should be targeted by the tests.
-•	Identifies the motivation for and ideas behind the test areas to be covered.
-•	Outlines the testing approach that will be used.
-•	Identifies the required resources and provides an estimate of the test efforts.
-•	Lists the deliverable elements of the test project.]
+*	[Identifies the items that should be targeted by the tests.
+*	Identifies the motivation for and ideas behind the test areas to be covered.
+*	Outlines the testing approach that will be used.
+*	Identifies the required resources and provides an estimate of the test efforts.
+*	Lists the deliverable elements of the test project.]
 ###	Scope
 [Describe the levels of testingfor example, Unit, Integration, or Systemand the types of testingsuch as Functionality, Usability, Reliability, Performance, and Supportabilitythat will be addressed by this Test Plan. It is also important to provide a general indication of significant areas that will be excluded from scope, especially where the intended audience might otherwise reasonably assume the inclusion of those areas.
 Note: Avoid placing detail here that you will repeat in sections 3, Target Test Items, and 4,Outline of Planned Tests.]
@@ -34,15 +32,15 @@ This section should only be about three to five paragraphs in length.]
 [Provide a brief description of the background surrounding why the test effort defined by this Test Plan will be undertaken. Include information such as the key problem being solved, the major benefits of the solution, the planned architecture of the solution, and a brief history of the project. Where this information is defined in other documents, you can include references to those other more detailed documents if appropriate. This section should only be about three to five paragraphs in length.]
 ###	Evaluation Mission
 [Provide a brief statement that defines the mission for the evaluation effort in the current iteration. This statement might incorporate one or more concerns including:
-•	find as many bugs as possible
-•	find important problems, assess perceived quality risks
-•	advise about perceived project risks
-•	certify to a standard
-•	verify a specification (requirements, design or claims)
-•	advise about product quality, satisfy stakeholders
-•	advise about testing
-•	fulfill process mandates
-•	and so forth
+*	find as many bugs as possible
+*	find important problems, assess perceived quality risks
+*	advise about perceived project risks
+*	certify to a standard
+*	verify a specification (requirements, design or claims)
+*	advise about product quality, satisfy stakeholders
+*	advise about testing
+*	fulfill process mandates
+*	and so forth
 Each mission provides a different context to the test effort and alters the way in which testing should be approached.]
 ###	Test Motivators
 [Provide an outline of the key elements that will motivate the testing effort in this iteration. Testing will be motivated by many thingsquality risks, technical risks, project risks, use cases, functional requirements, non-functional requirements, design elements, suspected failures or faults, change requests, and so forth.]
