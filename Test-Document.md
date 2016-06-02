@@ -1,7 +1,7 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)
 **Test Plan**  
 **Version 1.0**  
-
+# Test - Plan 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
@@ -42,9 +42,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Test Plan
-
-<Iteration/ Master> Test Plan
 ## 1. Introduction
 ###	1.1 Purpose
 Documentation of all testing used and implemented during the development of strebo, a web application to interact with several socialmedia networks.
