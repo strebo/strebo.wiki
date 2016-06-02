@@ -118,15 +118,46 @@ If the work on the project "strebo" has ended, there is no further need for this
 ## 4.2 Deliverables
 
 ###	4.2.1 Test Evaluation Summaries
-Travis runs the functional and unit tests on each push. The generated evaluation summary can be found on our travis site. It can either fail, pass or error.  
-TDB PICTURE INSERT
+Travis runs the functional and unit tests on each push. The generated evaluation summary can be found on our travis site. It can either fail, pass or error.
+
+Automatic Travis CI PHPUnit Testing:
+
+![](http://s33.postimg.org/swvwxu2nj/travisreport.png)
+
+Travis Build: https://travis-ci.org/strebo/strebo/
+
 ###	4.2.2 Reporting on Test Coverage
 The Test report created on Travis is reported to Code Climate.  
-TBD LINK CODE CLIMATE
+
+Test Coverage Report on Code Climate:
+
+![](http://s33.postimg.org/cyltlktm7/testcoverage.png)
+
+Link: https://codeclimate.com/github/strebo/strebo/coverage
+
 ###	4.2.3 Perceived Quality Reports
 Sonar Qube and Code Climate generate quality reports and show the issues in our code.  
-The Performance Profile Testing with Crome generates a JavaScript CPU Profile.  
-TBD LINKS
+The Performance Profile Testing with Crome generates a JavaScript CPU Profile. 
+
+SonarQube Quality Report: 
+
+![](http://s33.postimg.org/gwgfwyzfz/sonarqube.png)
+
+Link: http://sonarqube.it.dh-karlsruhe.de/overview?id=5357
+
+Code Climate Quality Report:
+
+![](http://s33.postimg.org/thhdjrh0v/ccreport.png)
+
+Link: https://codeclimate.com/github/strebo/strebo
+
+Chrome Developer Tools Profiling:
+
+![](http://s33.postimg.org/6cxpgjban/chromeprof.png)
+
+Angular Batarang for Chrome:
+
+![](http://s33.postimg.org/4tui674rz/angularprof.png)
 
 ## 5. Testing Workflow
 We use PHPUnit for testing
@@ -148,23 +179,26 @@ If a build failed the creator of the build is notified to ensure that the issues
 | --- | --- | --- |
 | Ubuntu| 14.04| Operating System|
 | Apache| newest| WebServer|
-| PHP|  7.0.6 Threadsafe| Various packages enabled|
+| PHP|  7.0.6 Thread-Safe| Various packages enabled|
 | Chrome| newest| Browser|
-| PHP Storm| newest| IDE|
-| Node| 6.2.0|  programm for js|
+| PHPStorm| newest| IDE|
+| node.js | 6.2.0|  Serversided JavaScript |
 
 ### 6.3 Productivity and Support Tools
 | Tool Category or Type	| Tool Brand Name | Vendor or In-house | Version |
 | --- | --- | --- | --- |
-| Metrics | SonarQube | Sonar-Source | 4.5.7 |
+| Metrics | SonarQube | Sonar-Source SA. | 4.5.7 |
 | Metrics | Code Climate | Code Climate | newest |
+| Testing | PHPUnit | Open Source | 5.3 |
+| Profiling | Chrome | Google Inc. | newest |
+| Profiling | Angular Batarang | Google Inc. | newest |
 	
 
 ### 6.4 Test Environment Configurations
 
 | Configuration Name | Description | Implemented in Physical Configuration |
 | --- | --- | --- |
-| Average user configuration| Number of users who are accessing the application at the same time| 2 Users|
+| Average user configuration| Number of users who are accessing the application at the same time| 1 User |
 | Minimal configuration suppoted| Speed and power of the internet connection provided by the server host.| 100Mbit/s|
 | Minimal configuration supported| Performance of the application server and database server. | WebServer with 2GB RAM and Ubuntu 14.04 |
 
@@ -184,5 +218,5 @@ This table shows the staffing assumptions for the test effort.
 ## 8. Iteration Milestones
 | Milestone	Planned | Start Date | End Date |
 | --- | --- | --- |
-| at least 20% test coverage | project start | 30.05.2016|
-| test pass suites | project start | 30.05.2016 |
+| At least 20% Test Coverage | Project Start | 30.05.2016|
+| Release Build Passes | Project Start | 30.05.2016 |
