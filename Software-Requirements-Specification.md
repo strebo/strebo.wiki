@@ -92,7 +92,17 @@ The following picture provides an overview of the different Use-Cases that displ
 
 The following picture provides an overview of the different Use-Cases that display the possible functions of strebo.
 
-![](https://github.com/strebo/strebo/blob/master/documentation/Overall%20Use%20Case%20Diagram.png)
+![](https://github.com/strebo/strebo/blob/master/documentation/Overall%20Use%20Case%20Diagram.png)  
+
+### 2.1 Environmental Setup
+Strebo is build with php and JavaScript. The used php version is php7 ad the JavaScript Framework is AngularJS.  
+Strebo runs on a Linux Server hosted by 1&1 and is displayed using an Apache2 Server.
+
+### 2.2 Deployment Diagram
+Here you can see our deployment Diagram:
+
+![](https://github.com/strebo/strebo/blob/master/documentation/Deployment_Diagram.png)
+
 
 ## 3. Specific Requirements  
 strebo requires a modern web browser for full functionality. In addition there are strong dependencies to several APIs. To get information from social media platforms we use APIs like the Twitter API or Facebook API. The support of APIs and their functions are very different, so the integration of these APIs will be also very different and maybe it is also necessary to scrape data from websites.
