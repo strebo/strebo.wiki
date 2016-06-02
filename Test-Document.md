@@ -78,33 +78,33 @@ Stress testing the application, unit testing the frontend or profile testing the
 #### 3.1.1 Function Testing
 |||
 | --- | --- |
-| Technique Objective: | Proving that the functionalities of the Use Cases work on screen. |  
-| Technique: | We use Behant and Mink for the functional testing of our php code, as our project is created using php. Behat uses feature files to set what is tested. |  
-| Oracles: | The tests run via Travis CI, each time there is a push to the master branch of the project. |  
-| Required Tools: | Commandline or IDE cappable of running behat / mink, as well as a HTML5 browser to display the screenflow. |  
-| Success Criteria: | The Success Criteria is, that all Tests complete successfully. This means that all tested Use Cases work propperly. |  
-| Special Considerations:| n/a |
+| **Technique Objective:** | Proving that the functionalities of the Use Cases work on screen. |  
+| **Technique:** | We use Behant and Mink for the functional testing of our php code, as our project is created using php. Behat uses feature files to set what is tested. |  
+| **Oracles:** | The tests run via Travis CI, each time there is a push to the master branch of the project. |  
+| **Required Tools:** | Commandline or IDE cappable of running behat / mink, as well as a HTML5 browser to display the screenflow. |  
+| **Success Criteria:** | The Success Criteria is, that all Tests complete successfully. This means that all tested Use Cases work propperly. |  
+| **Special Considerations:**| n/a |
 
 
 #### 3.1.2 Unit Testing
 |||
 | --- | --- |
-| Technique Objective: | Proving that all functions work on a logical correct base for our PHP backend and that the code runs even after it got modified. |  
-| Technique: | Writing PHPUnit Tests for backend and running of these tests. |  
-| Oracles: | The tests run via Travis CI, each time there is a push to the master branch of the project. |  
-| Required Tools: | PHPUnit and IDE cappable of running tests. |  
-| Success Criteria: | The Success Criteria is, that all Tests complete successfully. This means that the logic is implemented propperly. |  
-| Special Considerations: | Not everything can be covered with Unit Tests. |  
+| **Technique Objective:** | Proving that all functions work on a logical correct base for our PHP backend and that the code runs even after it got modified. |  
+| **Technique:** | Writing PHPUnit Tests for backend and running of these tests. |  
+| **Oracles:** | The tests run via Travis CI, each time there is a push to the master branch of the project. |  
+| **Required Tools:** | PHPUnit and IDE cappable of running tests. |  
+| **Success Criteria:** | The Success Criteria is, that all Tests complete successfully. This means that the logic is implemented propperly. |  
+| **Special Considerations:** | Not everything can be covered with Unit Tests. |  
 
 #### 3.1.3 Performance Profiling
 |||
 | --- | --- |
-| Technique Objective: | Measures the time complexity of our app on clientside, as well as the frequency and the duration of function calls. |  
-| Technique: | Using Chrome Developer Tools --> Profile Testing, to profile where the execution time is spent in our app's JavaScript functions. |  
-| Oracles: | Has to be executed manually on demand. |  
-| Required Tools: | Chrome Developer Tools, Angular Batarang (Chrome Extensiton) |  
-| Success Criteria: | The Success Criteria is, that the used time is minimal. This means that the side is loading fast so that the user has a great experience in exploring our website. |  
-| Special Considerations: | This does not test the performance of the backend system. |  
+| **Technique Objective:** | Measures the time complexity of our app on clientside, as well as the frequency and the duration of function calls. |  
+| **Technique:** | Using Chrome Developer Tools --> Profile Testing, to profile where the execution time is spent in our app's JavaScript functions. |  
+| **Oracles:** | Has to be executed manually on demand. |  
+| **Required Tools:** | Chrome Developer Tools, Angular Batarang (Chrome Extensiton) |  
+| **Success Criteria:** | The Success Criteria is, that the used time is minimal. This means that the side is loading fast so that the user has a great experience in exploring our website. |  
+| **Special Considerations:** | This does not test the performance of the backend system. |  
 
 ## 4. Entry and Exit Criteria
 ###	4.1 Test Plan
@@ -174,37 +174,12 @@ This table shows the staffing assumptions for the test effort.
 
 | Role | Resources | Specific Responsibilities or Comments|
 | --- | --- | --- |
-| Test Manager | Aram Parsegyan | Provides management oversight. Responsibilities include:
-*	planning and logistics
-*	agree mission
-*	identify motivators
-*	acquire appropriate resources
-*	present management reporting
-*	advocate the interests of test
-*	evaluate effectiveness of test effort |
-| Test Analyst | Fabian Retkowski| Identifies and defines the specific tests to be conducted. Responsibilities include:
-*	identify test ideas
-*	define test details
-*	determine test results
-*	document change requests
-*	evaluate product quality |
-| Test Designer | Aram Parsegyan | Defines the technical approach to the implementation of the test effort. Responsibilities include:
-*	define test approach
-*	define test automation architecture
-*	verify test techniques
-*	define testability elements
-*	structure test implementation |
-| Tester | Fabian Retkowski, Aram Parsegyan, David Schreck| Implements and executes the tests. Responsibilities include:
-*	implement tests and test suites
-*	execute test suites
-*	log results
-*	analyze and recover from test failures
-*	document incidents |
-| Test System Administrator| David Schreck | Ensures test environment and assets are managed and maintained. Responsibilities include:
-*	administer test management system
-*	install and support access to, and recovery of, test environment configurations and test labs |  
-| Implementer | Aram Parsegyan | Implements and unit tests the test classes and test packages. Responsibilities include:
-*	creates the test components required to support testability requirements as defined by the designer |
+| Test Manager | Aram Parsegyan | Provides management oversight. Responsibilities include: <ul> <li>planning and logistics</li><li>agree mission</li><li>identify motivators</li><li>acquire appropriate resources</li><li>present management reporting</li><li>advocate the interests of test</li><li>evaluate effectiveness of test effort</li></ul> |
+| Test Analyst | Fabian Retkowski| Identifies and defines the specific tests to be conducted. Responsibilities include: <ul> <li>identify test ideas</li><li>define test details</li><li>determine test results</li><li>	document change requests</li><li>evaluate product quality</li></ul> |
+| Test Designer | Aram Parsegyan | Defines the technical approach to the implementation of the test effort. Responsibilities include: <ul><li>define test approach</li><li>define test automation architecture</li><li>verify test techniques</li><li>define testability elements</li><li>structure test implementation</li></ul> |
+| Tester | Fabian Retkowski, Aram Parsegyan, David Schreck| Implements and executes the tests. Responsibilities include: <ul><li>implement tests and test suites</li><li>execute test suites</li><li>log results</li><li>	analyze and recover from test failures</li><li>document incidents</li></ul> |
+| Test System Administrator| David Schreck | Ensures test environment and assets are managed and maintained. Responsibilities include: <ul><li>administer test management system</li><li>install and support access to, and recovery of, test environment configurations and test labs</li></ul> |  
+| Implementer | Aram Parsegyan | Implements and unit tests the test classes and test packages. Responsibilities include:<ul><li>creates the test components required to support testability requirements as defined by the designer</li></ul> |
 
 ## 8. Iteration Milestones
 | Milestone	Planned | Start Date | End Date |
