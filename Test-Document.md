@@ -6,88 +6,80 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-  - [	Introduction](#introduction)
-    - [	Purpose](#purpose)
-    - [	Scope](#scope)
-    - [	Intended Audience](#intended-audience)
-    - [	Document Structure](#document-structure)
-  - [	Evaluation Mission and Test Motivation](#evaluation-mission-and-test-motivation)
-    - [	Background](#background)
-    - [	Evaluation Mission](#evaluation-mission)
-    - [	Test Motivators](#test-motivators)
-    - [	Target Test Items](#target-test-items)
-  - [	Outline of Planned Tests](#outline-of-planned-tests)
-    - [	Outline of Test Inclusions](#outline-of-test-inclusions)
-    - [	Outline of Other Candidates for Potential Inclusion](#outline-of-other-candidates-for-potential-inclusion)
-  - [	Test Approach](#test-approach)
-    - [	Testing Techniques and Types](#testing-techniques-and-types)
-      - [	Function Testing](#function-testing)
-      - [	Unit Testing](#unit-testing)
-      - [	Performance Profiling](#performance-profiling)
-  - [	Entry and Exit Criteria](#entry-and-exit-criteria)
-    - [	Test Plan](#test-plan)
-      - [	Test Plan Entry Criteria](#test-plan-entry-criteria)
-      - [	Test Plan Exit Criteria](#test-plan-exit-criteria)
-  - [	Deliverables](#deliverables)
-    - [	Test Evaluation Summaries](#test-evaluation-summaries)
-    - [	Reporting on Test Coverage](#reporting-on-test-coverage)
-    - [	Perceived Quality Reports](#perceived-quality-reports)
-  - [	Testing Workflow](#testing-workflow)
-  - [	Environmental Needs](#environmental-needs)
-    - [	Base System Hardware](#base-system-hardware)
-    - [	Base Software Elements in the Test Environment](#base-software-elements-in-the-test-environment)
-    - [	Productivity and Support Tools](#productivity-and-support-tools)
-    - [	Test Environment Configurations](#test-environment-configurations)
-  - [	Responsibilities, Staffing, and Training Needs](#responsibilities-staffing-and-training-needs)
-    - [	People and Roles](#people-and-roles)
-  - [	Iteration Milestones](#iteration-milestones)
+- [Test Plan](#test-plan)
+  - [1. Introduction](#1-introduction)
+    - [	1.1 Purpose](#11-purpose)
+    - [	1.2 Scope](#12-scope)
+    - [	1.3 Intended Audience](#13-intended-audience)
+    - [	1.4 Background](#14-background)
+    - [	1.5 Evaluation Mission](#15-evaluation-mission)
+    - [	1.6 Test Motivators](#16-test-motivators)
+    - [	1.7 Target Test Items](#17-target-test-items)
+  - [2. Outline of Planned Tests](#2-outline-of-planned-tests)
+    - [	2.1 Outline of Test Inclusions](#21-outline-of-test-inclusions)
+    - [	2.2 Outline of Other Candidates for Potential Inclusion](#22-outline-of-other-candidates-for-potential-inclusion)
+  - [3. Test Approach](#3-test-approach)
+    - [	3.1 Testing Techniques and Types](#31-testing-techniques-and-types)
+      - [3.1.1 Function Testing](#311-function-testing)
+      - [3.1.2 Unit Testing](#312-unit-testing)
+      - [3.1.3 Performance Profiling](#313-performance-profiling)
+  - [4. Entry and Exit Criteria](#4-entry-and-exit-criteria)
+    - [	4.1 Test Plan](#41-test-plan)
+      - [4.1.1 Test Plan Entry Criteria](#411-test-plan-entry-criteria)
+      - [4.1.2 Test Plan Exit Criteria](#412-test-plan-exit-criteria)
+  - [4.2 Deliverables](#42-deliverables)
+    - [	4.2.1 Test Evaluation Summaries](#421-test-evaluation-summaries)
+    - [	4.2.2 Reporting on Test Coverage](#422-reporting-on-test-coverage)
+    - [	4.2.3 Perceived Quality Reports](#423-perceived-quality-reports)
+  - [5. Testing Workflow](#5-testing-workflow)
+  - [6. Environmental Needs](#6-environmental-needs)
+    - [6.1 Base System Hardware](#61-base-system-hardware)
+    - [6.2 Base Software Elements in the Test Environment](#62-base-software-elements-in-the-test-environment)
+    - [6.3 Productivity and Support Tools](#63-productivity-and-support-tools)
+    - [6.4 Test Environment Configurations](#64-test-environment-configurations)
+  - [7. Responsibilities, Staffing, and Training Needs](#7-responsibilities-staffing-and-training-needs)
+    - [	7.1 People and Roles](#71-people-and-roles)
+  - [8. Iteration Milestones](#8-iteration-milestones)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-
-
 
 # Test Plan
 
 <Iteration/ Master> Test Plan
-##	Introduction
-###	Purpose
+## 1. Introduction
+###	1.1 Purpose
 Documentation of all testing used and implemented during the development of strebo, a web application to interact with several socialmedia networks.
 
-###	Scope
+###	1.2 Scope
 The scope of the testing of our project consist of three parts: Unit testing the PHP backend on a webserver, functional testing the AngularJS frontend and profile testing the frontend.
 
-###	Intended Audience
+###	1.3 Intended Audience
 The intended audience of this test plan are project members and stakeholder. It shall provide all information needed to get an overview as well as to technically understand the testing.
 
-###	Document Structure
-[This subsection outlines what the rest of the Test Plan contains and gives an introduction to how the rest of the document is organized. This section may be eliminated if a Table of Contents is used.]
-##	Evaluation Mission and Test Motivation
-
-###	Background
+###	1.4 Background
 By testing our project, we make sure that all changes to the sourcecode do not break the functionality. Also by integrating the test process in our deployment process, we make sure that only working versions of our project getting deployed. So the web application is always available.
 
-###	Evaluation Mission
+###	1.5 Evaluation Mission
 The evalution mission is to find bugs and logical errors as well as other issues like long loading and bad performance and take steps to solve these.
 
-###	Test Motivators
+###	1.6 Test Motivators
 Our motivation is to reduce quality risks and technical risks. This will help us to realize our use cases and to provide stability of our application.
-###	Target Test Items
+###	1.7 Target Test Items
 The listing below identifies those test items – software, hardware, and supporting product elements – that have been identified as targets for testing. This list represents what items will be tested.
 * AngularJS Frontend
 * PHP Backend
 
-##	Outline of Planned Tests
+## 2. Outline of Planned Tests
 
-###	Outline of Test Inclusions
+###	2.1 Outline of Test Inclusions
 Unit testing the PHP backend and functional testing as well as profile testing the frontend.
-###	Outline of Other Candidates for Potential Inclusion
+###	2.2 Outline of Other Candidates for Potential Inclusion
 Stress testing the application, unit testing the frontend or profile testing the PHP backend might be potential test cases but these are not in scope of our testing process yet.
 
-##	Test Approach
+## 3. Test Approach
 
-###	Testing Techniques and Types
-####	Function Testing
+###	3.1 Testing Techniques and Types
+#### 3.1.1 Function Testing
 
 |Technique Objective: | Proving that the functionalities of the Use Cases work on screen. |
 |Technique:	| We use Behant and Mink for the functional testing of our php code, as our project is created using php. Behat uses feature files to set what is tested. |
@@ -97,7 +89,7 @@ Stress testing the application, unit testing the frontend or profile testing the
 |Special Considerations:| n/a |
 
 
-####	Unit Testing
+#### 3.1.2 Unit Testing
 
 |Technique Objective: | Proving that all functions work on a logical correct base for our PHP backend and that the code runs even after it got modified. |
 |Technique:	| Writing PHPUnit Tests for backend and running of these tests. |
@@ -106,7 +98,7 @@ Stress testing the application, unit testing the frontend or profile testing the
 |Success Criteria:|	The Success Criteria is, that all Tests complete successfully. This means that the logic is implemented propperly. |
 |Special Considerations:| Not everything can be covered with Unit Tests. |
 
-####	Performance Profiling
+#### 3.1.3 Performance Profiling
 
 |Technique Objective: | Measures the time complexity of our app on clientside, as well as the frequency and the duration of function calls. |
 |Technique:	| Using Chrome Developer Tools --> Profile Testing, to profile where the execution time is spent in our app's JavaScript functions. |
@@ -115,43 +107,43 @@ Stress testing the application, unit testing the frontend or profile testing the
 |Success Criteria:|	The Success Criteria is, that the used time is minimal. This means that the side is loading fast so that the user has a great experience in exploring our website. |
 |Special Considerations:| This does not test the performance of the backend system. |
 
-##	Entry and Exit Criteria
-###	Test Plan
+## 4. Entry and Exit Criteria
+###	4.1 Test Plan
 
-####	Test Plan Entry Criteria
+#### 4.1.1 Test Plan Entry Criteria
 This Test Plan can begin as soon as the development and build environment is set, all Use Cases are defined and the development has begun.
 
-####	Test Plan Exit Criteria
+#### 4.1.2 Test Plan Exit Criteria
 If the work on the project "strebo" has ended, there is no further need for this Test Plan. This can occur because of a successful release or because the project got cancled.
 
-##	Deliverables
+## 4.2 Deliverables
 
-###	Test Evaluation Summaries
+###	4.2.1 Test Evaluation Summaries
 Travis runs the functional and unit tests on each push. The generated evaluation summary can be found on our travis site. It can either fail, pass or error.  
 TDB PICTURE INSERT
-###	Reporting on Test Coverage
+###	4.2.2 Reporting on Test Coverage
 The Test report created on Travis is reported to Code Climate.  
 TBD LINK CODE CLIMATE
-###	Perceived Quality Reports
+###	4.2.3 Perceived Quality Reports
 Sonar Qube and Code Climate generate quality reports and show the issues in our code.  
 The Performance Profile Testing with Crome generates a JavaScript CPU Profile.  
 TBD LINKS
 
-##	Testing Workflow
+## 5. Testing Workflow
 We use PHPUnit for testing
 As our build process supports testing, every push to the master branch causes the functional and unit tests to be run by Travis CI.
 All the test results are reported to SonarQube as well as to Code Climate. Code Climate also receives the Code Coverage.
 If the build and all quality reports were successful the project is deployed to our server.
 If a build failed the creator of the build is notified to ensure that the issues are addressed immediately.
 
-##	Environmental Needs
+## 6. Environmental Needs
 
-###	Base System Hardware
+### 6.1 Base System Hardware
 | Resource | Quantity | Name and Type |
 | WebServer with PHP, Apache and node.js| 1 | strebo.net, Linux system |
 | Test Environment | 3 | localhost, xampp |
 
-###	Base Software Elements in the Test Environment
+### 6.2 Base Software Elements in the Test Environment
 |Software Element Name | Version | Type and Other Notes |
 |Ubuntu|14.04|Operating System|
 |Apache|newest|WebServer|
@@ -160,21 +152,21 @@ If a build failed the creator of the build is notified to ensure that the issues
 |PHP Storm|newest|IDE|
 |Node|6.2.0|programm for js|
 
-###	Productivity and Support Tools
+### 6.3 Productivity and Support Tools
 | Tool Category or Type	| Tool Brand Name |Vendor or In-house | Version |
 | Metrics | SonarQube | Sonar-Source | 4.5.7 |
 | Metrics | Code Climate | Code Climate | newest |
 	
 
-###	Test Environment Configurations
+### 6.4 Test Environment Configurations
 
 |Configuration Name | Description | Implemented in Physical Configuration |
 |Average user configuration|Number of users who are accessing the application at the same time|2 Users|
 |Minimal configuration suppoted|Speed and power of the internet connection provided by the server host.|100Mbit/s|
 |Minimal configuration supported|Performance of the application server and database server.|WebServer with 2GB RAM and Ubuntu 14.04 |
 
-##	Responsibilities, Staffing, and Training Needs
-###	People and Roles
+## 7. Responsibilities, Staffing, and Training Needs
+###	7.1 People and Roles
 This table shows the staffing assumptions for the test effort.
 
 | Role | Resources | Specific Responsibilities or Comments
@@ -216,7 +208,7 @@ Responsibilities include:
 Responsibilities include:
 *	creates the test components required to support testability requirements as defined by the designer |
 
-##	Iteration Milestones
+## 8. Iteration Milestones
 |Milestone	Planned | Start Date | End Date |
 |at least 20% test coverage | project start | 30.05.2016|
 |test pass suites|project start|30.05.2016| 
