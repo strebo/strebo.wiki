@@ -6,7 +6,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Test Plan](#test-plan)
   - [	Introduction](#introduction)
     - [	Purpose](#purpose)
     - [	Scope](#scope)
