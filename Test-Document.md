@@ -174,8 +174,7 @@ This table shows the staffing assumptions for the test effort.
 
 | Role | Resources | Specific Responsibilities or Comments|
 | --- | --- | --- |
-| Test Manager | Aram Parsegyan | Provides management oversight.
-Responsibilities include:
+| Test Manager | Aram Parsegyan | Provides management oversight. Responsibilities include:
 *	planning and logistics
 *	agree mission
 *	identify motivators
@@ -183,33 +182,28 @@ Responsibilities include:
 *	present management reporting
 *	advocate the interests of test
 *	evaluate effectiveness of test effort |
-| Test Analyst | Fabian Retkowski| Identifies and defines the specific tests to be conducted.
-Responsibilities include:
+| Test Analyst | Fabian Retkowski| Identifies and defines the specific tests to be conducted. Responsibilities include:
 *	identify test ideas
 *	define test details
 *	determine test results
 *	document change requests
 *	evaluate product quality |
-| Test Designer | Aram Parsegyan | Defines the technical approach to the implementation of the test effort.
-Responsibilities include:
+| Test Designer | Aram Parsegyan | Defines the technical approach to the implementation of the test effort. Responsibilities include:
 *	define test approach
 *	define test automation architecture
 *	verify test techniques
 *	define testability elements
 *	structure test implementation |
-| Tester | Fabian Retkowski, Aram Parsegyan, David Schreck| Implements and executes the tests.
-Responsibilities include:
+| Tester | Fabian Retkowski, Aram Parsegyan, David Schreck| Implements and executes the tests. Responsibilities include:
 *	implement tests and test suites
 *	execute test suites
 *	log results
 *	analyze and recover from test failures
 *	document incidents |
-| Test System Administrator| David Schreck | Ensures test environment and assets are managed and maintained.
-Responsibilities include:
+| Test System Administrator| David Schreck | Ensures test environment and assets are managed and maintained. Responsibilities include:
 *	administer test management system
 *	install and support access to, and recovery of, test environment configurations and test labs |  
-| Implementer | Aram Parsegyan | Implements and unit tests the test classes and test packages.
-Responsibilities include:
+| Implementer | Aram Parsegyan | Implements and unit tests the test classes and test packages. Responsibilities include:
 *	creates the test components required to support testability requirements as defined by the designer |
 
 ## 8. Iteration Milestones
