@@ -76,6 +76,7 @@ Stress testing the application, unit testing the frontend or profile testing the
 
 ###	3.1 Testing Techniques and Types
 #### 3.1.1 Function Testing
+|||
 | --- | --- |
 | Technique Objective: | Proving that the functionalities of the Use Cases work on screen. |  
 | Technique: | We use Behant and Mink for the functional testing of our php code, as our project is created using php. Behat uses feature files to set what is tested. |  
@@ -86,6 +87,7 @@ Stress testing the application, unit testing the frontend or profile testing the
 
 
 #### 3.1.2 Unit Testing
+|||
 | --- | --- |
 | Technique Objective: | Proving that all functions work on a logical correct base for our PHP backend and that the code runs even after it got modified. |  
 | Technique: | Writing PHPUnit Tests for backend and running of these tests. |  
@@ -95,6 +97,7 @@ Stress testing the application, unit testing the frontend or profile testing the
 | Special Considerations: | Not everything can be covered with Unit Tests. |  
 
 #### 3.1.3 Performance Profiling
+|||
 | --- | --- |
 | Technique Objective: | Measures the time complexity of our app on clientside, as well as the frequency and the duration of function calls. |  
 | Technique: | Using Chrome Developer Tools --> Profile Testing, to profile where the execution time is spent in our app's JavaScript functions. |  
@@ -204,7 +207,7 @@ Responsibilities include:
 | Test System Administrator| David Schreck | Ensures test environment and assets are managed and maintained.
 Responsibilities include:
 *	administer test management system
-*	install and support access to, and recovery of, test environment configurations and test labs|  
+*	install and support access to, and recovery of, test environment configurations and test labs |  
 | Implementer | Aram Parsegyan | Implements and unit tests the test classes and test packages.
 Responsibilities include:
 *	creates the test components required to support testability requirements as defined by the designer |
