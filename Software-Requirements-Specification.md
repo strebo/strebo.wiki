@@ -88,11 +88,10 @@ To achieve this goal, strebo provides a clear and uniform way to get all the imp
 For example the user is able to search in all of the supported networks for posts specified by entered keywords.  
   
 One of the two main functions of strebo is the trend board. The trend board gives the user an overview of what actually is going on in the single networks. The other main function of strebo is the personal dash board. After an successful login procedure to the social networks of the user, all the newsfeeds of the users networks get embedded in his personal dashboard.
+
 The following picture provides an overview of the different Use-Cases that display the possible functions of strebo.  
 
-The following picture provides an overview of the different Use-Cases that display the possible functions of strebo.
-
-![](https://github.com/strebo/strebo/blob/master/documentation/Overall%20Use%20Case%20Diagram.png)  
+![](http://fs5.directupload.net/images/160607/y6zjsr6z.png)  
 
 ### 2.1 Environmental Setup
 
