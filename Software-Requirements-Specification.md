@@ -72,9 +72,9 @@ Social Media Network
 
 
 ### 1.4 References  
+[Overview](https://github.com/strebo/strebo/wiki)
 [Wordpress](https://strebo.wordpress.com/)  
 [GitHub](https://github.com/strebo/strebo)  
-[Heroku-Web-App](http://strebo.herokuapp.com/)  
 [strebo](http://www.strebo.net/)  
 [Scrum Board](http://jira.it.dh-karlsruhe.de:8080/secure/RapidBoard.jspa?rapidView=9&projectKey=STREB&view=planning.nodetail)  
 [Gantt Chart](https://github.com/strebo/strebo/blob/master/documentation/Strebo_GanttChart.pdf)
@@ -95,14 +95,34 @@ The following picture provides an overview of the different Use-Cases that displ
 ![](https://github.com/strebo/strebo/blob/master/documentation/Overall%20Use%20Case%20Diagram.png)  
 
 ### 2.1 Environmental Setup
-Strebo is build with php and JavaScript. The used php version is php7 ad the JavaScript Framework is AngularJS.  
-Strebo runs on a Linux Server hosted by 1&1 and is displayed using an Apache2 Server.
+
+Our application is web-based, so on client side, technologies like HTML5, CSS3 and JavaScript are used. Some Frameworks like jQuery will help us here and for example AngularJS for MVC purposes. On serverside we use a PHP application which is hosted on an 1&1 web server. The communication between serverside and clientside will be achieved with WebSockets. To get information from social media platforms we use several APIs, for example the Twitter API or Facebook API. The support of APIs and their functions are very different, so the integration of these APIs will be also very different and maybe it is also necessary to scrape data from websites. In addition we use a little node.js authentication server.
+
+![](http://fs5.directupload.net/images/160607/hlibvxtq.png)
 
 ### 2.2 Deployment Diagram
-Here you can see our deployment Diagram:
+You will get a rough overview about our build and deployment process (it’s the same since we use PHP) in the following flow chart:
 
-![](https://github.com/strebo/strebo/blob/master/documentation/Deployment_Diagram.png)
+![](https://strebo.files.wordpress.com/2016/06/blank-flowchart-new-page.png?w=1122)
 
+It all begins with a GitHub Push / Pull Request which triggers Travis CI to execute the build and deployment process and Code Climate to create a Quality Report. This happens via Webhooks. Then Travis CI creates a Test Report and send it to Code Climate, so it will be informed about our Code Coverage. For SonarQube there will be created a Quality Report. After that our PHPUnit tests will be executed. Depending on the success there is a jira connection which creates a ticket (in case of a fail) or the deployment process on the server will be started. The server pulls from GitHub, updates the dependencies and then restart the servers. If an error occures while execution, the server restarts automatically after 10 seconds. So strebo.net is nearly always available.
+
+travis.yml: https://github.com/strebo/strebo/blob/master/.travis.yml
+
+Start Scripts to make auto deployment possible:
+
+https://github.com/strebo/strebo/blob/master/start.sh
+
+https://github.com/strebo/strebo/blob/master/serverstart.sh
+
+https://github.com/strebo/strebo/blob/master/nserverstart.sh
+
+Here you see what happens if a build process fails. There will be automatically created a jira ticket:
+
+![](https://strebo.files.wordpress.com/2016/06/travis-error.png?w=1122)
+
+Bash Script which informs Jira:
+https://github.com/strebo/strebo/blob/master/.send_ticket.sh
 
 ## 3. Specific Requirements  
 strebo requires a modern web browser for full functionality. In addition there are strong dependencies to several APIs. To get information from social media platforms we use APIs like the Twitter API or Facebook API. The support of APIs and their functions are very different, so the integration of these APIs will be also very different and maybe it is also necessary to scrape data from websites.
