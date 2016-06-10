@@ -61,9 +61,6 @@ Our application is web-based, so on client side, technologies like HTML5, CSS3 a
 
 ![](http://fs5.directupload.net/images/160607/hlibvxtq.png)
 
-
-## 3. Architectural Goals and Constraints
-
 strebo wants to follow the principles of MVC which is defined as:
 
 > Model–view–controller (MVC) is a software architectural pattern for implementing user interfaces on computers.
@@ -71,6 +68,8 @@ strebo wants to follow the principles of MVC which is defined as:
 > internal representations of information from the ways that information is presented to or accepted from the user.
 
 The advantage of an architecture like this is that it improves the general overview of your application, you can easily change, extend or reuse coding later.
+
+## 3. Architectural Goals and Constraints
 
 We use Google's AngularJS as our MVC framework in the project. This MVC enables us to create a really flexible client side single page web application which fits perfectly in our vision of strebo, the social trend board, and of showing real time trends.
 
