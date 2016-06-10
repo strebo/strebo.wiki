@@ -61,31 +61,16 @@ Our application is web-based, so on client side, technologies like HTML5, CSS3 a
 
 ![](http://fs5.directupload.net/images/160607/hlibvxtq.png)
 
-### 2.2 Deployment Diagram
-You will get a rough overview about our build and deployment process (it’s the same since we use PHP) in the following flow chart:
-
-![](https://strebo.files.wordpress.com/2016/06/blank-flowchart-new-page.png?w=1122)
-
-It all begins with a GitHub Push / Pull Request which triggers Travis CI to execute the build and deployment process and Code Climate to create a Quality Report. This happens via Webhooks. Then Travis CI creates a Test Report and send it to Code Climate, so it will be informed about our Code Coverage. For SonarQube there will be created a Quality Report. After that our PHPUnit tests will be executed. Depending on the success there is a jira connection which creates a ticket (in case of a fail) or the deployment process on the server will be started. The server pulls from GitHub, updates the dependencies and then restart the servers. If an error occures while execution, the server restarts automatically after 10 seconds. So strebo.net is nearly always available.
-
-travis.yml: https://github.com/strebo/strebo/blob/master/.travis.yml
-
-Start Scripts to make auto deployment possible:
-
-https://github.com/strebo/strebo/blob/master/start.sh
-
-https://github.com/strebo/strebo/blob/master/serverstart.sh
-
-https://github.com/strebo/strebo/blob/master/nserverstart.sh
-
-Here you see what happens if a build process fails. There will be automatically created a jira ticket:
-
-![](https://strebo.files.wordpress.com/2016/06/travis-error.png?w=1122)
-
-Bash Script which informs Jira:
-https://github.com/strebo/strebo/blob/master/.send_ticket.sh
 
 ## 3. Architectural Goals and Constraints
+
+strebo wants to follow the principles of MVC which is defined as:
+
+> Model–view–controller (MVC) is a software architectural pattern for implementing user interfaces on computers.
+> It divides a given software application into three interconnected parts, so as to separate
+> internal representations of information from the ways that information is presented to or accepted from the user.
+
+The advantage of an architecture like this is that it improves the general overview of your application, you can easily change, extend or reuse coding later.
 
 We use Google's AngularJS as our MVC framework in the project. This MVC enables us to create a really flexible client side single page web application which fits perfectly in our vision of strebo, the social trend board, and of showing real time trends.
 
@@ -139,6 +124,29 @@ For our project we use a vserver running ubuntu.
 Our View and Controller parts are located on clientside. The Controller part of our application obtains the necessary data for the single Use Cases from the server, which afterwards will be displayed to the user through the users browser.
 
 The connection between Server and Clients will be build by websockets.
+
+You will get a rough overview about our build and deployment process (it’s the same since we use PHP) in the following flow chart:
+
+![](https://strebo.files.wordpress.com/2016/06/blank-flowchart-new-page.png?w=1122)
+
+It all begins with a GitHub Push / Pull Request which triggers Travis CI to execute the build and deployment process and Code Climate to create a Quality Report. This happens via Webhooks. Then Travis CI creates a Test Report and send it to Code Climate, so it will be informed about our Code Coverage. For SonarQube there will be created a Quality Report. After that our PHPUnit tests will be executed. Depending on the success there is a jira connection which creates a ticket (in case of a fail) or the deployment process on the server will be started. The server pulls from GitHub, updates the dependencies and then restart the servers. If an error occures while execution, the server restarts automatically after 10 seconds. So strebo.net is nearly always available.
+
+travis.yml: https://github.com/strebo/strebo/blob/master/.travis.yml
+
+Start Scripts to make auto deployment possible:
+
+https://github.com/strebo/strebo/blob/master/start.sh
+
+https://github.com/strebo/strebo/blob/master/serverstart.sh
+
+https://github.com/strebo/strebo/blob/master/nserverstart.sh
+
+Here you see what happens if a build process fails. There will be automatically created a jira ticket:
+
+![](https://strebo.files.wordpress.com/2016/06/travis-error.png?w=1122)
+
+Bash Script which informs Jira:
+https://github.com/strebo/strebo/blob/master/.send_ticket.sh
   
 ## 8. Implementation View
   
