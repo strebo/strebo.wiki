@@ -72,12 +72,30 @@ Social Media Network
 
 
 ### 1.4 References  
-[Overview](https://github.com/strebo/strebo/wiki)
-[Wordpress](https://strebo.wordpress.com/)  
-[GitHub](https://github.com/strebo/strebo)  
-[strebo](http://www.strebo.net/)  
-[Scrum Board](http://jira.it.dh-karlsruhe.de:8080/secure/RapidBoard.jspa?rapidView=9&projectKey=STREB&view=planning.nodetail)  
-[Gantt Chart](https://github.com/strebo/strebo/blob/master/documentation/Strebo_GanttChart.pdf)
+* [Overview](https://github.com/strebo/strebo/wiki)
+* [Wordpress](https://strebo.wordpress.com/)  
+* [GitHub](https://github.com/strebo/strebo)  
+* [Live Demo](http://www.strebo.net/)  
+* [Scrum Board](http://jira.it.dh-karlsruhe.de:8080/secure/RapidBoard.jsparapidView=9&projectKey=STREB&view=planning.nodetail)  
+* [Gantt Chart](https://github.com/strebo/strebo/blob/master/documentation/Strebo_GanttChart.pdf)
+* [Software Requirements Specification](https://github.com/strebo/strebo/wiki/Software-Requirements-Specification)
+* [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)
+* [Test Plan](https://github.com/strebo/strebo/wiki/Test-Document)
+* [Risk Management](https://github.com/strebo/strebo/wiki/Risk-Management)
+
+Use Cases:
+
+* [Connect to the Supported Social Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-the-Supported-Social-Networks)
+* [Show item in a detail view](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-item-in-a-detail-view)
+* [Show items as feed](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-items-as-feed)
+* [Show items by social networks as decks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-items-by--social-networks-as-decks)
+* [Show Trends of Supported Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Trends-of-Supported-Networks)
+* [Switch between different Views](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Switch-between-different-Views)
+* [Search for Topics and hashtags](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Search-for-Topics-and-Hashtags)
+* [Show Newsfeed of your Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Newsfeed-of-your-Networks)
+* [Drag'n'Drop the deck view items](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Drag'n'Drop-the-deck-view-items)
+* [Show Trends depending on Areas/Countries](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Trends-depending-on-Areas-Countries)
+* [Connect to the Supported Social Network Accounts](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-Supported-Social-Media-Network-Accounts)
 
 ### 1.5 Overview  
 First, this document will provide an overall description. After that the requirements will be specified and at the end there will be supporting information.
