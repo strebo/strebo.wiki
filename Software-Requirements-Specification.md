@@ -115,40 +115,43 @@ The following picture provides an overview of the different Use-Cases that displ
 strebo requires a modern web browser for full functionality. In addition there are strong dependencies to several APIs. To get information from social media platforms we use APIs like the Twitter API or Facebook API. The support of APIs and their functions are very different, so the integration of these APIs will be also very different and maybe it is also necessary to scrape data from websites.
 
 ### 3.1 Functionality  
-The diagram under „2. Overall Description“ provides an overview over all Use Cases that are possible. Here they will be explained.
+The diagram under „Overall Description“ provides an overview over all Use Cases that are thinkable. Here they will be explained.
 
 #### 3.1.1 Trend Board  
 The Trend Board is one main function that is provided by strebo, accessible by everyone. The following features are planned:
-* Show trends of supported networks
-  * Recent posts and upcoming trends of the networks supported by strebo
-  * More information about this use case can be found at [UC-1](https://github.com/strebo/strebo/wiki/UC-1).
-* Show trends depending on specified factors
-  * e.g. age of the content creators, gender, ...
-* Show trends depending on areas/countries
-  * Trends displayed by country: England tweets about topic a, Germany about topic b
-* Show world map with live posting activities
+* **Show trends of supported networks**
+  * Show recent posts and upcoming trends of the networks supported by strebo
+  * More information about this use case can be found at [Use Case Document for Show Trends of Supported Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Trends-of-Supported-Networks).
+* **Show trends depending on areas/countries**
+  * Show what posts and trends are relevant at a specific location for example Germany, USA or Worldwide
+  * More information about this use case can be found at [Use Case Document for Show Trends depending on Areas / Countries](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Trends-depending-on-Areas-Countries).
+* **Show world map with live posting activities**
   * Red dots on a world map to indicate how many people post per minute/posts per minute --> many posts more dots!
   * possible feature: reference between posting activity and topics that are posted
 
 #### 3.1.2 Personal Dashboard  
 The Personal Dashboard is only available after the user connects to one ore more supported Social Networks, as listed under 3.1.5. It is meant to display the following things:  
   
-* Show Newsfeed of your networks
+* **Show Newsfeed of your networks**
   * Display the recent posts from the connected Social Networks
+  * More information about this use case can be found at [Use Case Document for Show Newsfeed of your Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Newsfeed-of-your-Networks).
+
+
 
 #### 3.1.3 Search for Topics and Hashtags  
 Search for specific posts and news in the supported Social Networks. Does not require the user to be connected with Social Media Networks.
+More information about this use case can be found at [Use Case Document for Search for Topics and Hashtags](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Search-for-Topics-and-Hashtags).
 
 #### 3.1.4 Connect to supported Social Media Network Accounts  
 Provides the functionality to connect to the supported Social Media Networks. This function uses the use case „Connect to Supported Social Networks“.
 There will be one icon per Social Network to display which Networks are currently connected. These icons will also open a pop-up window where the user can provide his/her user credentials for connecting to the Social Media Network.
 Required to be able to access the Personal Dashboard.
-More information about this use case can be found at [UC-2](https://github.com/strebo/strebo/wiki/UC-2).
+More information about this use case can be found at [Use Case Document for Connect to Supported Social Media Network Accounts](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-Supported-Social-Media-Network-Accounts).
 
-#### 3.1.5 Connect to Supported Social Networks  
+#### 3.1.5 Connect to the Supported Social Networks  
 This function uses the different APIs provided by the Social Media Networks. 
 After strebo is connected via the APIs, the Trend Board uses the gathered information from the Networks to display them. The connection to the APIs is also used to grant the users the ability to connect to their own Social Media accounts. 
-The following Social Media Networks are planned:  
+The following Social Media Networks are possible:  
   
 * Connect to YouTube
 * Connect to Twitter
@@ -156,36 +159,41 @@ The following Social Media Networks are planned:
 * Connect to Tumblr
 * Connect to Facebook
 * Connect to SoundCloud
-* Connect to other Social Networks  
-  
-The use case "Connect to other Social Networks" is a placeholder for more Social Networks that might be supported in the future.
+* Connect to 9gag
+* Connect to 4chan
+* Connect to Bing News
 
+More information about this use case can be found at [Use Case Document for Connect to the Supported Social Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-the-Supported-Social-Networks).
+
+**Note:** Since these Use Cases are very similiar, we only have a single Use Case Document for. But because of the very different API possibilities, every single network should be seen as it's own Use Case.
+  
 #### 3.1.6 Views  
 There will be different Views available. With "View" is meant how the recent trends and posts are displayed on the screen.  
 The user will be able to change between the provided Views.  
+
 The following features are planned for the Views:
 * [Switch between different Views](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Switch-between-different-Views)
   * The user will be able to switch between the different available Views
 * [Show item in a detail view](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-item-in-a-detail-view)
   * There will be a detail view when you click on a single post
-  * Shows all available information about the post
+  * Shows all available information about a single post
 * [Show items as feed (Feed-View)](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-items-as-feed)
   * the Feed-View displays all posts from all Networks on one page
   * either shuffled or sorted (eg. by time, likes, ...)
 * [Show items by social networks as decks (Deck-View)](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-items-by--social-networks-as-decks)
-  * Each network has its own "Deck" to display the posts
-* Drag'n'Drop the deck view items
+  * Each network has its own 'Deck' to display the posts
   * the possibility for the user to arrange the decks
+  * You can drag'n'drop the networks in an arrangement that highlights your favorite networks. Because of it's complexity it's an own Use Case: [Drag'n'Drop the deck view items](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Drag'n'Drop-the-deck-view-items)
 
 #### 3.1.7 Statistics
 * Show general strebo statistics
   * eg. users per day
 * Show Personal Recommendations
-  * Suggested posts according to likes and own posts
-* Show Statistics about Trends etc.
+  * Suggested posts according to page likes and own posts
+* Show Statistics about Trends and Hashtags
   * Statistics like number of tweets with a specific hashtag in the last 30 minutes, topics that are talked about for over 48 hours
 * Show Personal Statistics
-  * Statistics like posts per hour
+  * Statistics of your own account
 
 ### 3.2 Usability  
 strebo aims to be easy understandable, so that there is only a small demand for a tutorial.  
@@ -194,10 +202,10 @@ The login function, which allows users to connect to different Social Media Plat
 
 ### 3.3 Reliability  
 #### 3.3.1 Availability  
-It is very likely that strebo will be available 24 hours a day (server issues can happen, so we can't guarantee that), so the users are able to use it whenever they like to do so!  
+It is very likely that strebo will be available 24 hours a day (server issues can happen, so we can't guarantee that), so the users are able to use it whenever they like to do so! To higher the availability we already implemented an automatic server restart in case of any server error. 
 
 #### 3.3.2 Mean Time Between Failures  
-to be determined  
+Since we only deploy in case of a successful build there should be no failures. If there is a server error / failure while the server is running, it will be restarted after 10 seconds.
 
 #### 3.3.3 Mean Time To Repair  
 The mean time to repair depends on the reason for the failure and the time it occurs.  
@@ -205,78 +213,83 @@ If the failure was caused by an update it will take roughly an hour to deploy an
 If the failure was caused by a server crash or due to the unavailability of one or more APIs, the mean time to repair depends on how fast the providers are able to restore their systems.  
 
 #### 3.3.4 Accuracy  
-There will be several test types to ensure that strebo is working as intended to provide a high accuracy.  
+There will be several test types to ensure that strebo is working as intended to provide a high accuracy. 
+ 
 #### 3.3.5 Bugs  
 There are several types of bugs, that are categorized here.  
   
 **Minor Bug**  
-* A minor bug has no influence on the functions of strebo, but it can cause the system to be slightly slower, what might be noticeable in longer loading time.  
+A minor bug has no influence on the functions of strebo, but it can cause the system to be slightly slower, what might be noticeable in longer loading time.  
 
 **Significant Bug**  
-* A significant bug has influence on the usability of strebo. This means that the users are not able to access the full functionality of strebo.  
+A significant bug has influence on the usability of strebo. This means that the users are not able to access the full functionality of strebo.  
 
 **Critical Bug**  
-* A critical bug causes the program to be terminated. strebo will not be available until the bug is fixed.  
-
+A critical bug causes the program to be terminated. strebo will not be available until the bug is fixed.  
 
 ### 3.4 Performance  
 #### 3.4.1 Response Time  
-We aim to hold the response time as low as possible but we are not yet able to give exact numbers, as strebo is not running yet.
+We aim to hold the response time as low as possible. So we cache the data we get from the social networks so we don't have to make requests everytime a user visits strebo.net. The personal board will take a while, because we have to make specific requests for the respective user.
 
 #### 3.4.2 Throughput  
-to be determined
+not applicable (n/a)
 
 #### 3.4.3 Capacity  
-The maximum capacity of strebo is limited by the amount of ram that the server provides. The exact numbers are to be determined.
+The maximum capacity of strebo is limited by the amount of ram that the server provides. If many users request the personal board, there has to be many API requests, therefore this feature isn't that good with multiple connections (means slow performance).
 
 #### 3.4.4 Degradation Modes  
 In case that the system has been degraded, strebo will not be able to provide full functionality but at least the trend board has to work.
 
 #### 3.4.5 Resource Utilization  
-We are going to use a server from 1&1 with 1GB of ram.
+There is server from 1&1 is available with 1GB of ram.
 
 ### 3.5 Supportability  
 In building strebo we will stick to coding standards and naming conventions for php. This will enhance the code and makes it easier to find bugs and keep the system running.
 
 ### 3.6 Design Constrains  
-to be determined
+Since we want to build a single page web application, we are really flexible regarding to our design.
+All information about our architecture can be found at our [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document) 
 
 ### 3.7 On-line User Documentation and Help System Requirements  
-to be determined
+strebo wants to be simple as possible, so the user doesn't need any documentation.
+But for the best user experience we consider tooltips and similarities as a help system for our users.
 
 ### 3.8 Purchase Components  
-not applicable
+not applicable (n/a)
 
 ### 3.9 Interfaces  
 #### 3.9.1 User Interfaces  
-strebo will implement the functionality of a personal dashboard. To get access to this dashboard a user can use the different login interfaces available through the bottom bar of the website.  
+The trend board will be available without any connections to social media accounts, but strebo will also implement the functionality of a personal dashboard. To get access to this dashboard a user can use the different login interfaces available through the bottom bar of the website.  
 The login functions are provided through the APIs from the Social Media Platforms, that are described under 3.9.3 Software Interfaces.
 
 #### 3.9.2 Hardware Interfaces  
-not applicable
+not applicable (n/a)
 
 #### 3.9.3 Software Interfaces  
 strebo is going to interact with the different APIs that are provided by the different Social Media Platforms. 
-The different APIs from the following Social Media Platforms are going to be used:  
-* Facebook
-* Twitter
-* Instagram
-* Youtube
-* tumblr
-  
-More information about the APIs are going to be added as soon as we start developing with them.
+The different APIs from the following Social Media Platforms are considered to be used:  
+* YouTube: Public and Private Feed is available
+* Twitter: Public Feed is available, Private Feed seems to be too complex (that's the reason why there is no Sign In With Twitter somewhere ;) )
+* Instagram: Public and Private Feed WAS available, since June 2016 the API changed and there is no chance no to grab the public or private feed
+* Tumblr: Not implemented yet
+* Facebook: Private Feed is available
+* SoundCloud: Public Feed is available
+* 9gag: Public Feed is available
+* 4chan: Public Feed is available
+* Bing News: Public Feed is available
 
 #### 3.9.4 Communications Interfaces
-to be determined
+not applicable (n/a)
 
 ### 3.10 Licensing Requirements
-to be determined
+not applicable (n/a)
 
 ### 3.11  Legal, Copyright, and Other Notes
-o be determined
+Some networks don't allow to save any data in a database, so the data will be hold in runtime (in RAM).
+In addition some network don't allow hundreds of thousands requests every day.  
 
 ### 3.12 Applicable Standards
-We will stick to coding standards for php. References will be provided here soon.
+We will stick to the PSR coding standards for php: [PSR Coding Standard](http://www.php-fig.org/psr/)
 
 ## 4. Supporting Information
-to be determined
+not applicable (n/a)
