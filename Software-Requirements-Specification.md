@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)
 **Software Requirements Specification**  
-**Version 1.3**  
+**Version 1.4**  
 # Software Requirements Specification  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -270,7 +270,7 @@ strebo is going to interact with the different APIs that are provided by the dif
 The different APIs from the following Social Media Platforms are considered to be used:  
 * YouTube: Public and Private Feed is available
 * Twitter: Public Feed is available, Private Feed seems to be too complex (that's the reason why there is no Sign In With Twitter somewhere ;) )
-* Instagram: Public and Private Feed WAS available, since June 2016 the API changed and there is no chance no to grab the public or private feed
+* Instagram: Public and Private Feed WAS available, since June 2016 the API changed and there is no chance now to grab the public or private feed
 * Tumblr: Not implemented yet
 * Facebook: Private Feed is available
 * SoundCloud: Public Feed is available
