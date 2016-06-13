@@ -2,6 +2,7 @@
 ### [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)
 ### [Risk Management](https://github.com/strebo/strebo/wiki/Risk-Management)
 ### [Test Plan](https://github.com/strebo/strebo/wiki/Test-Document)
+### [Metrics](https://github.com/strebo/strebo/wiki/Metrics)
 ### Use-Cases:  
 #### Semester 1:
 ##### [Connect to the Supported Social Networks](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-the-Supported-Social-Networks)
