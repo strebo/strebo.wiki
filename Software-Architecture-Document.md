@@ -114,14 +114,14 @@ Because of the requirement of real time capability and the fact we build a singl
 
 **Server**
 
-![Server](http://fs5.directupload.net/images/151130/efp7pa2m.png)
+![Server](https://github.com/strebo/strebo/blob/master/documentation/sad_server_diagram.jpg?raw=true)
   
 ### 5.2 Architecturally Significant Design Packages
 
 #### 5.2.1 Model
 
 The Model classes of our application are located on serverside. These PHP-Classes can be found below:
-![](http://fs5.directupload.net/images/151130/efp7pa2m.png)
+![](https://github.com/strebo/strebo/blob/master/documentation/sad_server_diagram.jpg?raw=true)
 
 #### 5.2.2 View
 
