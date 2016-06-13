@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Software Architecture Document**  
-**Version 1.0**  
+**Version 1.2**  
 # Software Architecture Document
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -133,7 +133,33 @@ The View components of our application are located on clientside and are build a
 
 The Controller part of our application is build with AngularJS. The contained classes can be found in the graphic below:
 ![](http://fs5.directupload.net/images/151125/znn9bujg.png)
-  
+
+### 5.3 Factory Pattern
+
+In our architecture we have implemented a factory pattern which is defined as:
+
+> In class-based programming, the factory method pattern is a creational pattern that uses factory methods to deal with
+> the
+> problem of creating objects without having to specify the exact class of the object that will be created. This is done
+> by creating objects by calling a factory method—either specified in an interface and implemented by child classes, or
+> implemented in a base class and optionally overridden by derived classes—rather than by calling a constructor.
+
+So we have added a ‘SocialNetworkFactory’ class. This one gets dynamically all available social network classes that are located in *Strebo/SocialNetworks*, creates instances of all of them and return these instances as array. In addition it is possible to create a specific social network instance. Before this class it was somehow handled by the ‘DataCollector’ class. But for modularization reasons, maintaining the overview and maybe for future use cases – it makes sense to outsource this task.
+
+The following screenshot shows our old implementation of our Backend logic:
+
+// tbd
+
+After refactoring our code and implementing the Factory Pattern the class diagram looked like this (the new implementation), new classes are highlighted:
+
+// tbd
+
+Code before – DataCollector.php: <a href="https://github.com/strebo/strebo/blob/b76fa858a0077cac43b1a8c88d16c5be671798c0/Strebo/DataCollector.php">Data Collector Old</a>
+
+Code after – DataCollector.php:<a href="https://github.com/strebo/strebo/blob/935b2cd9c8712f5656c741f276ed2812ee1ab823/Strebo/DataCollector.php">Data Collector New</a>
+
+Code – SocialNetworkFactory.php: <a href="https://github.com/strebo/strebo/blob/935b2cd9c8712f5656c741f276ed2812ee1ab823/Strebo/SocialNetworkFactory.php">Social Network Factory</a>
+
 ## 6. Process View
 
 (n/a)
