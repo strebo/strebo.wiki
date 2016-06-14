@@ -53,10 +53,12 @@ After this Use-Case the application shows the user all relevant information and 
 
 | Transaction | DETs | FTRs | RETs | Complexity |
 | --- | --- | --- | --- | --- |
-| EO | 1 | 1 | - | Low |
-| ILF | 1 | - | 1 | Low |
+| EO | 1-5 | 1 | - | Low |
+| ILF | 1 | - | 2 to 5 | Low |
 
-The DETs for EO is the number of posts shown in the detail view.
+The DETs for EO is the number of different information from the post shown in the detail view (eg, Name, Time, Picture).  
+The FTRs for EO is the number of posts seen in detail view (there can be only one post be shown in detail view at a time).
+The DETS for ILF is the number of posts transferd from backend to frontend (to be shown in detail view)
 
 ![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Show_item_detail_view_Domain_Characteristic_Table.PNG)  
 
