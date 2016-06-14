@@ -44,6 +44,12 @@ Strebo needs to be connected to the Social Networks.
 There are no postconditions.
 ## 6. Extension Points
 ### 6.1 Function Points
-![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_depending_on_Areas_Countries_Function_Points.png)
 
-This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| EQ | ~15 | 1 | - | Low |
+| ILF | 15 | 1 | - | Low |
+
+![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Show_Trends_depending_on_Areas_Countries_Domain_Characteristic_Table.png)
+
+This results in 10.1 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
