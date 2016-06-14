@@ -65,5 +65,15 @@ If an error occurred within the process of the use case, depending of the occurr
 The process then is interrupted and has to be started again.  
 ## 6. Extension Points
 ### 6.1 Function Points
+
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| EQ | ~15 | 1 | - | Low |
+| ILF | ~5 | - | 2 to 5 | Low |
+
+The EQ ist executed by the system as it collects the trends of the social networks.  
+The DETs for the this are the posts collected.  
+There is one FTR per Network (the data that is collected comes as one).
+
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_Domain_Characteristic_Table.PNG)  
-This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+This results in 10.1 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
