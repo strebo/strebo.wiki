@@ -56,7 +56,7 @@ After this Use-Case the application shows the user all relevant information and 
 | EO | 1 | 1 | - | Low |
 | ILF | 1 | - | 1 | Low |
 
-In this case there is only one DET - the post that is shown in Detail View.
+The DETs for EO is the number of posts shown in the detail view.
 
 ![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Show_item_detail_view_Domain_Characteristic_Table.PNG)  
 
