@@ -56,5 +56,12 @@ The precondition is dependent of the social network. In most cases the precondit
 After the execution of the flow, the system is able to interact with the specific social network and to make us of other use cases.
 ## 6. Extension Points
 ### 6.1 Function Points
-![](http://fs5.directupload.net/images/160416/dshk72op.png)
-This results in 5.05 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Connect_to_the_Supported_Social_Networks_Domain_Characteristic_Table.png)
+This results in 12.12 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| ILF (Data Collector) | 15 | - | 2 to 5 | Low |
+| EIF (Network API) | 15 | - | 2 to 5 | Low |
+
+As we do not use a database, DETs are defined as the number of posts that we collect from a network.
