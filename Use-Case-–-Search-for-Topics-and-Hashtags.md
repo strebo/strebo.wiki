@@ -52,5 +52,15 @@ There are no precondition but the user has to be on the loaded website. The he h
 After the execution the application shows the user the relevant posts to a specific topic.
 ## 6. Extension Points
 ### 6.1 Function Points
+
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| EQ | ~15 | 1 | - | Low |
+| ILF | ~5 | - | 2 to 5 | Low |
+
+The user searching is the EQ, which is then executed by the system as it collects the posts matching the search criteria.  
+The DETs for the this are the posts collected per network.  
+There is one FTR per Network (the data that is collected comes as one).
+
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Search_for_topics_and_hashtags_Domain_Characteristic_Table.PNG)  
-This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+This results in 10.1 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
