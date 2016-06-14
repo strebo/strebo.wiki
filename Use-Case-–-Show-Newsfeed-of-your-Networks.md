@@ -15,8 +15,10 @@
 - [3. Special Requirements](#3-special-requirements)
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
+  - [5.1 Showing blank screen at Personal Board](#51-showing-blank-screen-at-personal-board)
+  - [5.2 Showing Personal Newsfeed](#52-showing-personal-newsfeed)
 - [6. Extension Points](#6-extension-points)
-- [7. Function Points](#7-function-points)
+  - [6.1 Function Points](#61-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -42,9 +44,11 @@ The user needs an account for the Network he wants to connect to.
 ## 4. Preconditions
 The Social Networks need to provide an API for loging in and for retrieving personal posts.
 ## 5. Postconditions
-To be determined
+### 5.1 Showing blank screen at Personal Board
+If the User is not logged in to at least one Social Network, the Personal Board only shows a blank screen without posts
+### 5.2 Showing Personal Newsfeed
+If the User is logged in to one or more Social Networks, the Personal Board shows the Users Private Feed of all the Social Networks he is logged in.
 ## 6. Extension Points
-to be determined
-## 7. Function Points
+### 6.1 Function Points
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Newsfeed_of_your%20Networks_Domain_Characteristic_Table.PNG)  
 This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
