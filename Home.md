@@ -37,22 +37,41 @@
 
 ### Gantt Chart
 ### [Jira Sprints](http://jira.it.dh-karlsruhe.de:8080/secure/RapidBoard.jspa?rapidView=9&view=reporting&chart=burndownChart&sprint=199&estimate=field_timeestimate)
-// tbd: screenshots
+#### Sprint 5
+![](https://raw.githubusercontent.com/strebo/strebo/e7c22786bfe106bcc83d02c422a4b9c7c0cb766d/documentation/sprint2.PNG)
+#### Sprint 8
+![](https://raw.githubusercontent.com/strebo/strebo/e7c22786bfe106bcc83d02c422a4b9c7c0cb766d/documentation/sprint1.PNG)
 ### FP estimation
 ### Time Spending Report (Member Breakdown)
 
 ## Ability to Execute
 ### [Demo](http://strebo.net/)
-### Installation
-
+### [Installation](https://github.com/strebo/strebo/blob/master/README.md)
 ## 4. [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)
 ## 5. [Risk Management](https://github.com/strebo/strebo/wiki/Risk-Management)
 ## Automated Testing
 ## [Presentation](https://1drv.ms/p/s!AktnWDhNa6JJhpsFQ5tFQf8hU9JK1w)
 ## Blog Entries
-### Week 1
-### Week 2
-### ...
+### [Vision](https://strebo.wordpress.com/2015/09/29/vision/)
+### Week 1: [Team Roles and Technologies](https://strebo.wordpress.com/2015/10/05/team-roles/)
+### Week 2: [Software Requirements Specification](https://strebo.wordpress.com/2015/10/18/software-requirements-specification/)
+### Week 3: [Use Case Specifications](https://strebo.wordpress.com/2015/10/25/use-case-specications/)
+### Week 4: [Gherkin: feature files](https://strebo.wordpress.com/2015/11/02/behat-feature-files/)
+### Week 5: [UML Class Diagram](https://strebo.wordpress.com/2015/11/08/uml-class-diagram/)
+### Week 6: [Software Architecture Document](https://strebo.wordpress.com/2015/11/16/software-architecture-document/)
+### Week 7: [Jira](https://strebo.wordpress.com/2015/11/23/jira/)
+### Week 8: [Gantt Chart](https://strebo.wordpress.com/2015/11/29/gant-chart/)
+### [Midterm Project Report](https://strebo.wordpress.com/2015/12/22/midterm-project-report/)
+### Week 9: [Use Cases and Risk Management](https://strebo.wordpress.com/2016/04/10/semester-ii-use-cases-and-risk-management/)
+### Week 10: [Function Points](https://strebo.wordpress.com/2016/04/18/function-points/)
+### Week 11: [Unit Testing](https://strebo.wordpress.com/2016/04/24/unit-testing/)
+### Week 12: [Refactoring](https://strebo.wordpress.com/2016/05/01/refactoring/)
+### Week 13: [Design Pattern](https://strebo.wordpress.com/2016/05/08/design-pattern/)
+### Week 14: [Test Coverage](https://strebo.wordpress.com/2016/05/22/test-coverage/)
+### Week 15: [Metrics](https://strebo.wordpress.com/2016/05/22/metrics/)
+### Week 16: [Auto Deployment](https://strebo.wordpress.com/2016/06/03/auto-depolyment/)
+### Week 17: [Installation](https://strebo.wordpress.com/2016/06/09/installation/)
+### [Final Project Report](https://strebo.wordpress.com/2016/06/14/final/)
 ### Miscellaneous:
 ##### [Use Case Effort Estimation](https://github.com/strebo/strebo/wiki/Use-Case-Effort-Estimation)
 ##### [Function Points – Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table)
