@@ -58,7 +58,7 @@ After this Use-Case the application shows the user all relevant information and 
 
 The DETs for EO is the number of different information from the post shown in the detail view (eg, Name, Time, Picture).  
 The FTRs for EO is the number of posts seen in detail view (there can be only one post be shown in detail view at a time).
-The DETS for ILF is the number of posts transferd from backend to frontend (to be shown in detail view)
+The DETS for ILF is the number of posts explicit loaded from the collected posts (to be shown in detail view).
 
 ![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Show_item_detail_view_Domain_Characteristic_Table.PNG)  
 
