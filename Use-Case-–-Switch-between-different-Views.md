@@ -18,7 +18,7 @@
   - [5.1 Showing the trend board as deck view](#51-showing-the-trend-board-as-deck-view)
   - [5.2 Showing the trend board as feed view](#52-showing-the-trend-board-as-feed-view)
 - [6. Extension Points](#6-extension-points)
-- [7. Function Points](#7-function-points)
+  - [6.1 Function Points](#61-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -56,7 +56,6 @@ After this use case the system is showing the user the trend board in the deck v
 ### 5.2 Showing the trend board as feed view
 After this use case the system is showing the user the trend board in the feed view if the trend board was shown before in the deck view.  
 ## 6. Extension Points
-to be determined
-## 7. Function Points
+### 6.1 Function Points
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Switch_Views_%20Domain_Characteristic_Table.PNG)  
 This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
