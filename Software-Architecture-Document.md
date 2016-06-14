@@ -110,7 +110,7 @@ Because of the requirement of real time capability and the fact we build a singl
 
 **Client**
 
-![Client](http://fs5.directupload.net/images/151125/erza9spi.png)
+![Client](https://github.com/strebo/strebo/blob/master/documentation/MVC%20diagram.png?raw=true)
 
 **Server**
 
@@ -127,12 +127,12 @@ The Model classes of our application are located on serverside. These PHP-Classe
 
 The View components of our application are located on clientside and are build as AngularJS templates (views).
 
-![](http://fs5.directupload.net/images/151125/qlg9j6qn.png)
+![](https://github.com/strebo/strebo/blob/master/documentation/View%20diagram.png?raw=true)
 
 #### 5.2.3 Controller
 
 The Controller part of our application is build with AngularJS. The contained classes can be found in the graphic below:
-![](http://fs5.directupload.net/images/151125/znn9bujg.png)
+![](https://github.com/strebo/strebo/blob/master/documentation/MVC%20diagram.png?raw=true)
 
 ### 5.3 Factory Pattern
 
