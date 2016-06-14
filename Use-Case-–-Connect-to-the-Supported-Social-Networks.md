@@ -41,7 +41,7 @@ Other possible connections are:
 
 ## 2. Flow of Events
 ### 2.1 Basic Flow
-The process is triggerd by the system itself right after it has been started. The system connects to the single social networks by submitting the applications credentials.
+The process is triggerd by the system itself right after it has been started. The system connects to the single social networks by submitting the applications credentials. Afterwards the System holds the connections and use them to perform rerquests.
 
 ![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_to_the_Supported_Social_Networks_Activity_Diagram.png)  
 Figure 2.1.1
