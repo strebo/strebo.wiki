@@ -50,5 +50,16 @@ The application already has to be connected to the single social networks, has g
 After this Use-Case the application shows the user all relevant information and details about the selected item.  
 ## 6. Extension Points
 ### 6.1 Function Points
-![](http://fs5.directupload.net/images/160416/uqq95il5.png)
-This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| EO | 1 | 1 | - | Low |
+| ILF | 1 | - | 1 | Low |
+
+In this case there is only one DET - the post that is shown in Detail View.
+
+![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Show_item_detail_view_Domain_Characteristic_Table.PNG)  
+
+This results in 11.11 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+
+
