@@ -49,5 +49,14 @@ The application already has to be connected to the single social networks and ha
 After this use case the system is showing the user the trend board in the deck view.  
 ## 6. Extension Points
 ### 6.1 Function Points
-![](http://fs5.directupload.net/images/160416/uqq95il5.png)
-This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| EO | ~136 | 1 | - | Average |
+| ILF | ~5 | - | 2 to 5 | Low |
+
+The DETs for the EO is the amount of posts shown in the feed view.  
+The DETs for the ILF is ~5, as all posts from one network are collected at the same time and then send to the frontend (there are ~5 networks connected).  
+
+![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Show_items_as_decks_Domain_Characteristic_Table.PNG)  
+This results in 12.12 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
