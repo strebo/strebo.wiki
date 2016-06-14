@@ -11,6 +11,6 @@
 | Connect to YouTube | | | | | 12.12 |
 | Search for Topics and Hashtags | | | |  | 10.1 |
 | Show Newsfeed of your Networks | | | |  | 10.1 |
-| Drag'n'Drop the deck view items | | (1h 20m) | |  | 3.03 |
+| Drag'n'Drop the deck view items | | | |  | 3.03 |
 | Show Trends depending on Areas Countries | | | |  | 10.1 |
 | Connect to Supported Social Media Network Accounts | | | |  | 19.19 |
