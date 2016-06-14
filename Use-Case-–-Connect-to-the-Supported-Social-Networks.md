@@ -61,6 +61,6 @@ After the execution of the flow, the system is able to interact with the specifi
 | ILF (Data Collector) | 15 | - | 2 to 5 | Low |
 | EIF (Network API) | 15 | - | 2 to 5 | Low |
 
-As we do not use a database, DETs are defined as the number of posts that we collect from a network.
+As we do not use a database, for this Use Case DETs are defined as the number of posts that we collect from a network.
 ![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Connect_to_the_Supported_Social_Networks_Domain_Characteristic_Table.png)  
 This results in 12.12 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
