@@ -65,6 +65,20 @@ If an error occurred within the process of the use case, depending of the occuri
 The process then is interrupted and has to be started again.  
 ## 6. Extension Points
 ### 6.1 Function Points
-![](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_Function_Points.PNG)
 
-This results in 12.120000000000001 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| EO | ~15 | 1 | - | Low |
+| EQ | ~15 | 1 | - | Low |
+| ILF | 15 | - | 2 to 5 | Low |
+| EIF | 15 | - | 2 to 5 | Low |
+
+The EO is the data that the user gets displayed after successfully accessing the Personal Board.  
+The EQ is the user clicking on a "Login-Icon".  
+The ILF is the Data Collector.  
+The EIF is the API that is used to login and collect posts.  
+
+
+![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/UC-Connect_Supported_Social_network_Accounts_Domain_Characteristic_Table.png)
+
+This results in 19.19 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
