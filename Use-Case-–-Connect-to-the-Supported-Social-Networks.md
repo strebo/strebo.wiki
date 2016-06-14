@@ -41,7 +41,7 @@ Other possible connections are:
 
 ## 2. Flow of Events
 ### 2.1 Basic Flow
-To be determined
+The process is triggerd by the system itself right after it has been started. The system connects to the single social networks by submitting the applications credentials.
 
 ![Figure 2.1.1](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_to_the_Supported_Social_Networks_Activity_Diagram.png)  
 Figure 2.1.1
@@ -49,11 +49,11 @@ Figure 2.1.1
 ### 2.2 Alternative Flows
 No alternative flows determined  
 ## 3. Special Requirements
-To be determined
+To execute the flow, it is necessary to have a developer account and to have created an application at the specific social network.
 ## 4. Preconditions
 The precondition is dependent of the social network. In most cases the precondition is that there is an API available, even better if there is a framework to use. Sometimes there is also an user in that specific social network set as requirement. In other cases there could be web scraping considered as an option or the analysis of files or the RSS feed.
 ## 5. Postconditions
-To be determined
+After the execution of the flow, the system is able to interact with the specific social network and to make us of other use cases.
 ## 6. Extension Points
 ### 6.1 Function Points
 ![](http://fs5.directupload.net/images/160416/dshk72op.png)
