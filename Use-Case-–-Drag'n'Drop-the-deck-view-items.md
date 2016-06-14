@@ -16,7 +16,7 @@
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
 - [6. Extension Points](#6-extension-points)
-- [7. Function Points](#7-function-points)
+  - [6.1 Function Points](#61-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -42,8 +42,7 @@ The deck view has to be implemented.
 ## 5. Postconditions
 There are no postconditions.
 ## 6. Extension Points
-to be determined
-## 7. Function Points
+### 6.1 Function Points
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_depending_on_Areas_Countries_Function_Points.png)
 
 This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
