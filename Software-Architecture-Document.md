@@ -148,11 +148,11 @@ So we have added a ‘SocialNetworkFactory’ class. This one gets dynamically a
 
 The following screenshot shows our old implementation of our Backend logic:
 
-// tbd
+![](https://github.com/strebo/strebo/blob/master/documentation/strebo_uml.jpg?raw=true) 
 
 After refactoring our code and implementing the Factory Pattern the class diagram looked like this (the new implementation), new classes are highlighted:
 
-// tbd
+![](https://github.com/strebo/strebo/blob/master/documentation/strebo_uml_new.jpg?raw=true)
 
 Code before – DataCollector.php: <a href="https://github.com/strebo/strebo/blob/b76fa858a0077cac43b1a8c88d16c5be671798c0/Strebo/DataCollector.php">Data Collector Old</a>
 
