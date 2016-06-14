@@ -21,7 +21,7 @@
   - [5.1 Showing the trend board](#51-showing-the-trend-board)
   - [5.2 Showing falure message](#52-showing-falure-message)
 - [6. Extension Points](#6-extension-points)
-- [7. Function Points](#7-function-points)
+  - [6.1 Function Points](#61-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -64,8 +64,6 @@ After this use case the system is showing the user the trend board with the foun
 If an error occurred within the process of the use case, depending of the occurrence error the social network or the server shows the user a message with information about the occurred error.
 The process then is interrupted and has to be started again.  
 ## 6. Extension Points
-to be determined
-
-## 7. Function Points
+### 6.1 Function Points
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_Domain_Characteristic_Table.PNG)  
 This results in 4.04 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
