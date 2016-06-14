@@ -50,5 +50,11 @@ If the User is not logged in to at least one Social Network, the Personal Board 
 If the User is logged in to one or more Social Networks, the Personal Board shows the Users Private Feed of all the Social Networks he is logged in.
 ## 6. Extension Points
 ### 6.1 Function Points
+
+| Transaction | DETs | FTRs | RETs | Complexity |
+| --- | --- | --- | --- | --- |
+| EQ | ~15 | 1 | - | Low |
+| ILF | 15 | 1 | - | Low |
+
 ![](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Newsfeed_of_your%20Networks_Domain_Characteristic_Table.PNG)  
-This results in 7.07 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
+This results in 10.1 Project Function Points. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
