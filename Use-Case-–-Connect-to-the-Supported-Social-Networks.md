@@ -16,7 +16,7 @@
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
 - [6. Extension Points](#6-extension-points)
-- [7. Function Points](#7-function-points)
+  - [6.1 Function Points](#61-function-points)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -55,7 +55,6 @@ The precondition is dependent of the social network. In most cases the precondit
 ## 5. Postconditions
 To be determined
 ## 6. Extension Points
-to be determined
-## 7. Function Points
+### 6.1 Function Points
 ![](http://fs5.directupload.net/images/160416/dshk72op.png)
 This results in 5.05 Project Function Points for each social network use case. These Function Points are calculated in consideration of the project's [Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table).
