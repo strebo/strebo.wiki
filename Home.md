@@ -20,21 +20,23 @@
 #### 2.2.5 [Show Trends depending on Areas/Countries](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Show-Trends-depending-on-Areas-Countries)
 #### 2.2.6 [Connect to the Supported Social Network Accounts](https://github.com/strebo/strebo/wiki/Use-Case-%E2%80%93-Connect-to-Supported-Social-Media-Network-Accounts)
 
-## 3. Testing
-### 3.1 [Test Plan](https://github.com/strebo/strebo/wiki/Test-Document)
-### 3.2 [Feature Files On GitHub](https://github.com/strebo/strebo/tree/master/features)
-### 3.3 [Unit Tests On GitHub](https://github.com/strebo/strebo/tree/master/tests)
-### 3.4 [Travis CI: Test Log](https://travis-ci.org/strebo/strebo)
-### 3.5 Lifecycle Management and Metrics
-#### 3.5.1 [Code Climate](https://codeclimate.com/github/strebo/strebo)
-#### 3.5.2 [Code Coverage On Code Climate](https://codeclimate.com/github/strebo/strebo/coverage)
-#### 3.5.3 [SonarQube](http://193.196.7.25/overview?id=5357)
-#### 3.5.4 [Metric Analysis](https://github.com/strebo/strebo/wiki/Metrics)
+## 3. [Software Requirements Specification](https://github.com/strebo/strebo/wiki/Software-Requirements-Specification)  
+
+## 4. Testing
+### 4.1 [Test Plan](https://github.com/strebo/strebo/wiki/Test-Document)
+### 4.2 [Feature Files On GitHub](https://github.com/strebo/strebo/tree/master/features)
+### 4.3 [Unit Tests On GitHub](https://github.com/strebo/strebo/tree/master/tests)
+### 4.4 [Travis CI: Test Log](https://travis-ci.org/strebo/strebo)
+### 4.5 Lifecycle Management and Metrics
+#### 4.5.1 [Code Climate](https://codeclimate.com/github/strebo/strebo)
+#### 4.5.2 [Code Coverage On Code Climate](https://codeclimate.com/github/strebo/strebo/coverage)
+#### 4.5.3 [SonarQube](http://193.196.7.25/overview?id=5357)
+#### 4.5.4 [Metric Analysis](https://github.com/strebo/strebo/wiki/Metrics)
 
 ## Project Plan
 
 ### Gantt Chart
-### Jira
+### [Jira Sprints](http://jira.it.dh-karlsruhe.de:8080/secure/RapidBoard.jspa?rapidView=9&view=reporting&chart=burndownChart&sprint=199&estimate=field_timeestimate)
 // tbd: screenshots
 ### FP estimation
 ### Time Spending Report (Member Breakdown)
@@ -46,7 +48,6 @@
 ## 4. [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)
 ## 5. [Risk Management](https://github.com/strebo/strebo/wiki/Risk-Management)
 ## Automated Testing
-## 3. [Software Requirements Specification](https://github.com/strebo/strebo/wiki/Software-Requirements-Specification)  
 ## [Presentation](https://1drv.ms/p/s!AktnWDhNa6JJhpsFQ5tFQf8hU9JK1w)
 ## Blog Entries
 ### Week 1
