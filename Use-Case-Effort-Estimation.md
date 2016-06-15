@@ -18,3 +18,10 @@
 | Drag'n'Drop the deck view items | | | |  | 3.03 |
 | Show Trends depending on Areas Countries | | | |  | 10.1 |
 | Connect to Supported Social Media Network Accounts | | | |  | 19.19 |
+
+![FP Calculation Graph](https://raw.githubusercontent.com/strebo/strebo/master/documentation/FP_Estimation_Graph.png)  
+
+“Show items by Networks as Deck” as well as “Connect to Twitter” is an anomaly.
+While more time was needed to create the Network Decks and to actually make them look good, the basic coding for implementing Twitter Newsfeed needed less time than the FP would imply.  
+According to the FP Calculation for the second semester, the Use Case “Connect to Supported Network Accounts” is not in the graph, as this would cause the graph to be unreadable.  
+Furthermore it could be that the estimated time for the Use Cases in the second semester is not necessarily correct, as they were hard to calculate as we have connections to APIs and not every API behaves the same way.
