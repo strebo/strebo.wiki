@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Switch between different Views**  
-**Version 1.0**  
+**Version 1.1**  
 # Use Case Specification: Switch between different Views  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -42,14 +42,14 @@ Figure 2.1.2 (see button in upper right)
 Figure 2.1.3
 
 ![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Switch_Views_feature_screenshot.png)  
-Feature File
+[Link To Feature File](https://github.com/strebo/strebo/blob/master/features/Switch_Between_Different_Views.feature)
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
 ## 3. Special Requirements
 To be determined
 ## 4. Preconditions
-The application already has to be connected to the single social networks and has got the trends of the single networks. 
+The application already has to be connected to the single social networks and has got the trends of the single networks. You have to be either on the deck view or feed view to switch between them.
 ## 5. Postconditions
 ### 5.1 Showing the trend board as deck view
 After this use case the system is showing the user the trend board in the deck view if the trend board was shown before in the feed view.
