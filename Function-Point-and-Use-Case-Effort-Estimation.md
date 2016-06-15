@@ -23,7 +23,7 @@
 <sub>**Hint**: Because of the small range of function points some Use Cases are overlapping in this diagram, so it seems to be few dots on this diagram.*</sub>
 
 “Show items by Networks as Deck” as well as “Connect to Twitter” is an anomaly.
-While more time was needed to create the Network Decks and to actually make them look good, the basic coding for implementing Twitter Newsfeed needed less time than the FP would imply.  
+While less time was needed to create the Network Decks , the basic coding for implementing Twitter Newsfeed needed more time than the FP would imply.  
 
 According to the FP Calculation for the second semester, the Use Case “Connect to Supported Network Accounts” is not in the graph, as this would cause the graph to be unreadable.  
 
