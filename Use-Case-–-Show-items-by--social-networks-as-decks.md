@@ -37,7 +37,7 @@ Figure 2.1.1
 Figure 2.1.2
 
 ![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_items_as_decks_feature_screenshot.png)  
-![Link To Feature File](https://github.com/strebo/strebo/blob/master/features/Show_Items_By_Social_Networks_As_Decks.feature)
+[Link To Feature File](https://github.com/strebo/strebo/blob/master/features/Show_Items_By_Social_Networks_As_Decks.feature)
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
