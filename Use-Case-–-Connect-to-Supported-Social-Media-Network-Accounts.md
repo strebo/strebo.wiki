@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Connect to Supported Social Media Network Accounts**  
-**Version 1.0**  
+**Version 1.1**  
 # Use Case Specification: Connect to Supported Social Media Network Accounts  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -41,8 +41,9 @@ Mockup
 ![Activity Diagram](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_to_the_Supported_Social_Network_Accounts_Activity_Diagram.png)  
 Activity Diagram  
 
-![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_feature_screenshot.PNG)  
-Feature File  
+![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Connect_Supported_Social_network_Accounts_feature_screenshot.PNG)
+  
+[Link To Feature File](https://github.com/strebo/strebo/blob/master/features/Connect_to_Supported_Network_Accounts.feature)  
   
 ### 2.2 Alternative Flows
 No alternative flows determined.  
