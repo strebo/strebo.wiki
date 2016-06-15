@@ -8,7 +8,6 @@ Our Final Paper you will find [here](https://1drv.ms/w/s!AktnWDhNa6JJhp4NhJDLZpw
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  
 
-- [Overview](#overview)
   - [1. Overall Use Case Diagram](#1-overall-use-case-diagram)
   - [2. Use Cases](#2-use-cases)
     - [2.1 Semester 1:](#21-semester-1)
