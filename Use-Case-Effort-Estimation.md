@@ -9,6 +9,10 @@
 | Connect to Instagram  | 1h  | 6h  | 1h  |  8h | 12.12 |
 | Connect to SoundCloud  | 1h  | 6h  | 1h  | 8h  | 12.12 |
 | Connect to YouTube | | | | | 12.12 |
+| Connect to 9gag | | | | | 12.12 |
+| Connect to 4Chan| | | | | 12.12 |
+| Connect to Bing| | | | | 12.12 |
+| Connect to Facebook| | | | | 12.12 |
 | Search for Topics and Hashtags | | | |  | 10.1 |
 | Show Newsfeed of your Networks | | | |  | 10.1 |
 | Drag'n'Drop the deck view items | | | |  | 3.03 |
