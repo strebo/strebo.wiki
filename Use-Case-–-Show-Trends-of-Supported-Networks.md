@@ -44,7 +44,8 @@ Figure 2.1.1
 Figure 2.1.2
   
 ![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_Trends_of_Supported_Networks_feature_screenshot.PNG)  
-Feature File  
+
+[Link To Feature File](https://github.com/strebo/strebo/blob/master/features/Show_Items_By_Social_Networks_As_Decks.feature)
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
