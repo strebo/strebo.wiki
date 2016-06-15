@@ -1,3 +1,4 @@
+# Metrics
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  
@@ -12,8 +13,6 @@
     - [5.2 SonarQube](#52-sonarqube)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-# Metrics
 ## 1. Metric Tools
 We use Code Climate (it's also a Code Coverage Tool) and SonarQube as Metric Tools. Both are integrated in our deployment process by using Travis CI.
 
