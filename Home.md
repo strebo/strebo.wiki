@@ -1,6 +1,7 @@
 #Overview
 **Hint**: Please write us if a link is not working.
 
+Our Final Paper you will find [here](https://1drv.ms/w/s!AktnWDhNa6JJhp4NhJDLZpw-nYBPqw).
 ## 1. Overall Use Case Diagram
 
 ![](http://fs5.directupload.net/images/160607/y6zjsr6z.png)  
@@ -38,7 +39,9 @@
 
 ### 5.1 Gantt Chart
 [As PDF](https://github.com/strebo/strebo/blob/master/documentation/GanttComplete.pdf)  
+
 [As MS Project](https://github.com/strebo/strebo/blob/master/documentation/GanttComplete.mpp)
+
 ### 5.2 [Jira Sprints](http://jira.it.dh-karlsruhe.de:8080/secure/RapidBoard.jspa?rapidView=9&view=reporting&chart=burndownChart&sprint=199&estimate=field_timeestimate)
 #### 5.2.1 Sprint 5
 ![](https://raw.githubusercontent.com/strebo/strebo/e7c22786bfe106bcc83d02c422a4b9c7c0cb766d/documentation/sprint2.PNG)
@@ -47,8 +50,13 @@
 ### 5.3 [Function Point and Use Case Effort Estimation](https://github.com/strebo/strebo/wiki/Use-Case-Effort-Estimation) 
 ### 5.4 [Function Points – Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table)
 ### 5.5 Time Spending Report (Member Breakdown)
+
+[As Word Online Document (The Final Paper)](https://1drv.ms/w/s!AktnWDhNa6JJhp4NhJDLZpw-nYBPqw)
+
 [As Excel Sheet](https://github.com/strebo/strebo/blob/master/documentation/TimeSheet.xlsx)  
+
 [As PDF](https://github.com/strebo/strebo/blob/master/documentation/TimeSheet.pdf)
+
 ## 6. Ability to Execute
 ### 6.1 [Demo](http://strebo.net/)
 ### 6.2 [Installation](https://github.com/strebo/strebo/blob/master/README.md)
