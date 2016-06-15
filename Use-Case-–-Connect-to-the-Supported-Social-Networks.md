@@ -50,7 +50,9 @@ The process is triggerd by the system itself right after it has been started. Th
 Figure 2.1.1
 
 [Link To Feature File of Instagram](https://github.com/strebo/strebo/blob/master/features/Connect_to_Instagram.feature)
+
 [Link To Feature File of Twitter](https://github.com/strebo/strebo/blob/master/features/Connect_to_Twitter.feature)
+
 [Link To Feature File of SoundCloud](https://github.com/strebo/strebo/blob/master/features/Connect_to_Soundcloud.feature)
   
 ### 2.2 Alternative Flows
