@@ -26,4 +26,4 @@ While more time was needed to create the Network Decks and to actually make them
 
 According to the FP Calculation for the second semester, the Use Case “Connect to Supported Network Accounts” is not in the graph, as this would cause the graph to be unreadable.  
 
-Furthermore it could be that the estimated time for the Use Cases in the second semester is not necessarily correct, as they were hard to calculate as we have connections to APIs and not every API behaves the same way.
+Furthermore it could be that the estimated time for the Use Cases in the second semester is not necessarily correct, as they were hard to calculate as we have connections to APIs and not every API behaves the same way. In addition: We don't have any database, we don't persist data, we don't write data back. So Function Points seems to be optimized on backend applications, but we have a heavy client side application.
