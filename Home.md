@@ -84,3 +84,4 @@ Our Final Paper you will find [here](https://1drv.ms/w/s!AktnWDhNa6JJhp4NhJDLZpw
 ### 10.18 Week 16: [Auto Deployment](https://strebo.wordpress.com/2016/06/03/auto-depolyment/)
 ### 10.19 Week 17: [Installation](https://strebo.wordpress.com/2016/06/09/installation/)
 ### 10.20 [Final Project Report](https://strebo.wordpress.com/2016/06/14/final/)
+## 11. [Blog as PDF](https://github.com/strebo/strebo/blob/master/documentation/Blog%20_%20strebo%20_%20social%20trend%20board.pdf)
