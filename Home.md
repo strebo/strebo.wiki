@@ -48,7 +48,7 @@
 ### [Demo](http://strebo.net/)
 ### [Installation](https://github.com/strebo/strebo/blob/master/README.md)
 ## 4. [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)
-## 5. [Risk Management](https://github.com/strebo/strebo/wiki/Risk-Management)
+## 5. [Risk Management](https://1drv.ms/x/s!AktnWDhNa6JJhp4JGe4I_h0l_pyWrA)
 ## Automated Testing
 ## [Presentation](https://1drv.ms/p/s!AktnWDhNa6JJhpsFQ5tFQf8hU9JK1w)
 ## Blog Entries
