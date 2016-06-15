@@ -1,3 +1,4 @@
+![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)
 #Overview
 **Hint**: Please write us if a link is not working.
 
