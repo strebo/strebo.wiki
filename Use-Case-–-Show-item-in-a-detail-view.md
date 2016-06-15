@@ -48,8 +48,7 @@ No alternative flows determined
 There has to be posts on the dashboard, either the trend or private dashboard shown as a feed or deck view, so the user can click on a post. So there is a dependency to several other Use Cases.
 
 ## 4. Preconditions
-The application already has to be connected to the single social networks, has got the trends of the single networks as well as embedded them in to the Trend-Board.  
-
+The user has to be on the personal or private dashboard and has to wait until the posts are loaded.
 
 ## 5. Postconditions
 After this Use-Case the application shows the user all relevant information and details about the selected item.  
