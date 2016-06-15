@@ -15,7 +15,7 @@
 - [3. Special Requirements](#3-special-requirements)
   - [3.1 Internet Access](#31-internet-access)
   - [3.2 Avaialability of the social networks](#32-avaialability-of-the-social-networks)
-  - [3.3 Functions of the APIs](#34-functions-of-the-apis)
+  - [3.3 Functions of the APIs](#33-functions-of-the-apis)
 - [4. Preconditions](#4-preconditions)
 - [5. Postconditions](#5-postconditions)
 - [6. Extension Points](#6-extension-points)

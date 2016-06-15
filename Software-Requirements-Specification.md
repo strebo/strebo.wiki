@@ -20,7 +20,7 @@
     - [3.1.2 Personal Dashboard](#312-personal-dashboard)
     - [3.1.3 Search for Topics and Hashtags](#313-search-for-topics-and-hashtags)
     - [3.1.4 Connect to supported Social Media Network Accounts](#314-connect-to-supported-social-media-network-accounts)
-    - [3.1.5 Connect to Supported Social Networks](#315-connect-to-supported-social-networks)
+    - [3.1.5 Connect to the Supported Social Networks](#315-connect-to-the-supported-social-networks)
     - [3.1.6 Views](#316-views)
     - [3.1.7 Statistics](#317-statistics)
   - [3.2 Usability](#32-usability)

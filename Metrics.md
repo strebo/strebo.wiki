@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  
+
+- [Metrics](#metrics)
+  - [1. Metric Tools](#1-metric-tools)
+  - [2. Cyclomatic Complexity](#2-cyclomatic-complexity)
+  - [3. Code Duplications](#3-code-duplications)
+  - [4. Example for an Unresolved Metric](#4-example-for-an-unresolved-metric)
+  - [5. Overall Improvement](#5-overall-improvement)
+    - [5.1 Code Climate](#51-code-climate)
+    - [5.2 SonarQube](#52-sonarqube)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Metrics
 ## 1. Metric Tools
 We use Code Climate (it's also a Code Coverage Tool) and SonarQube as Metric Tools. Both are integrated in our deployment process by using Travis CI.
