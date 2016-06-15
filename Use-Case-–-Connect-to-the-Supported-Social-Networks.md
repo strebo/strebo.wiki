@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Connect to the Supported Social Networks**  
-**Version 1.0**  
+**Version 1.1**  
 # Use Case Specification: Connect to the Supported Social Networks  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -29,10 +29,13 @@ Implemented are the following connections:
 * Twitter
 * SoundCloud
 * YouTube
+* Facebook
+* 4chan
+* 9gag
+* Bing News
 
 Other possible connections are:
 * Reddit
-* Facebook
 * Wikipedia
 * Google
 * Flickr
