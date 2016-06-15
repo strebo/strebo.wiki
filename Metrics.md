@@ -3,7 +3,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  
 
-- [Metrics](#metrics)
   - [1. Metric Tools](#1-metric-tools)
   - [2. Cyclomatic Complexity](#2-cyclomatic-complexity)
   - [3. Code Duplications](#3-code-duplications)
