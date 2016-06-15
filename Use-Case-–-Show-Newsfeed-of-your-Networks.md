@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Show Newsfeed of your Networks**  
-**Version 1.0**  
+**Version 1.1**  
 # Use Case Specification: Show Newsfeed of your Networks  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -40,9 +40,9 @@ Figure 2.1.2
 ### 2.2 Alternative Flows
 The user is allready connected to one or more Social Networks on strebo. He can access his own Newsfeed by clicking on his Personal Board.  
 ## 3. Special Requirements
-The user needs an account for the Network he wants to connect to.
-## 4. Preconditions
 The Social Networks need to provide an API for loging in and for retrieving personal posts.
+## 4. Preconditions
+The user needs an account for the Network he wants to connect to.
 ## 5. Postconditions
 ### 5.1 Showing blank screen at Personal Board
 If the User is not logged in to at least one Social Network, the Personal Board only shows a blank screen without posts
