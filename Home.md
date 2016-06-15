@@ -41,7 +41,7 @@
 ![](https://raw.githubusercontent.com/strebo/strebo/e7c22786bfe106bcc83d02c422a4b9c7c0cb766d/documentation/sprint2.PNG)
 #### Sprint 8
 ![](https://raw.githubusercontent.com/strebo/strebo/e7c22786bfe106bcc83d02c422a4b9c7c0cb766d/documentation/sprint1.PNG)
-### FP estimation
+### [FP estimation](https://github.com/strebo/strebo/blob/master/documentation/FP_Estimation.pdf) 
 ### Time Spending Report (Member Breakdown)
 
 ## Ability to Execute
