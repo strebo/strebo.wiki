@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Show items as feed**  
-**Version 1.0**  
+**Version 1.1**  
 # Use Case Specification: Show items as feed  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -38,12 +38,12 @@ Figure 2.1.1
 Figure 2.1.2
 
 ![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_items_as_feed_feature_screenshot.png)  
-Feature File
+[Link To Feature File](https://github.com/strebo/strebo/blob/master/features/Show_Items_As_Feed.feature)
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
 ## 3. Special Requirements
-To be determined
+(n/a)
 ## 4. Preconditions
 The application already has to be connected to the single social networks and has got the trends of the single networks.  
 ## 5. Postconditions
