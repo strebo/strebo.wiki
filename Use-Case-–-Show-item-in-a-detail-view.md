@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)  
 **Show item in a detail view**  
-**Version 1.0**  
+**Version 1.1**  
 # Use Case Specification: Show item in a detail view  
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -38,14 +38,19 @@ Figure 2.1.1
 Figure 2.1.2
 
 ![Feature File](https://github.com/strebo/strebo/blob/master/documentation/UC-Show_item_detail_view_feature_screenshot.png)  
-Feature File
+
+[Link To Feature File](https://github.com/strebo/strebo/blob/master/features/Show_Item_In_Detail_View.feature)
   
 ### 2.2 Alternative Flows
 No alternative flows determined  
+
 ## 3. Special Requirements
-To be determined
+There has to be posts on the dashboard, either the trend or private dashboard shown as a feed or deck view, so the user can click on a post. So there is a dependency to several other Use Cases.
+
 ## 4. Preconditions
 The application already has to be connected to the single social networks, has got the trends of the single networks as well as embedded them in to the Trend-Board.  
+
+
 ## 5. Postconditions
 After this Use-Case the application shows the user all relevant information and details about the selected item.  
 ## 6. Extension Points
