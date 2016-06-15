@@ -44,10 +44,9 @@
 ![](https://raw.githubusercontent.com/strebo/strebo/e7c22786bfe106bcc83d02c422a4b9c7c0cb766d/documentation/sprint2.PNG)
 #### 5.2.2 Sprint 8
 ![](https://raw.githubusercontent.com/strebo/strebo/e7c22786bfe106bcc83d02c422a4b9c7c0cb766d/documentation/sprint1.PNG)
-### 5.3 [FP estimation](https://github.com/strebo/strebo/wiki/Use-Case-Effort-Estimation) 
-### 5.4 [Use Case Effort Estimation](https://github.com/strebo/strebo/wiki/Use-Case-Effort-Estimation)
-### 5.5 [Function Points – Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table)
-### 5.6 Time Spending Report (Member Breakdown)
+### 5.3 [Function Point and Use Case Effort Estimation](https://github.com/strebo/strebo/wiki/Use-Case-Effort-Estimation) 
+### 5.4 [Function Points – Complexity Adjustment Table](https://github.com/strebo/strebo/wiki/FP-%E2%80%93-Complexity-Adjustment-Table)
+### 5.5 Time Spending Report (Member Breakdown)
 [As Excel Sheet](https://github.com/strebo/strebo/blob/master/documentation/TimeSheet.xlsx)  
 [As PDF](https://github.com/strebo/strebo/blob/master/documentation/TimeSheet.pdf)
 ## 6. Ability to Execute
