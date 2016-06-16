@@ -108,7 +108,7 @@ Stress testing the application, unit testing the frontend or profile testing the
 | --- | --- |
 | **Technique Objective:** | Proving that the functionalities of the Use Cases work on screen. |  
 | **Technique:** | We use Behant and Mink for the functional testing of our php code, as our project is created using php. Behat uses feature files to set what is tested. |  
-| **Oracles:** | The tests run via Travis CI, each time there is a push to the master branch of the project. |  
+| **Oracles:** | Has to be executed manually on demand with help of the IDE. |  
 | **Required Tools:** | Commandline or IDE cappable of running behat / mink, as well as a HTML5 browser to display the screenflow. |  
 | **Success Criteria:** | The Success Criteria is, that all Tests complete successfully. This means that all tested Use Cases work propperly. |  
 | **Special Considerations:**| n/a |
