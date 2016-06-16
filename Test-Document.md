@@ -1,6 +1,6 @@
 ![](https://github.com/strebo/strebo/blob/master/resources/logo-large-with-subtitle.png)
 **Test Plan**  
-**Version 1.0**  
+**Version 1.1**  
 # Test Document 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -159,7 +159,7 @@ The Test report created on Travis is reported to Code Climate.
 
 Test Coverage Report on Code Climate:
 
-![](http://s33.postimg.org/cyltlktm7/testcoverage.png)
+![](http://fs5.directupload.net/images/160616/8ss2v2q4.png)
 
 Link: https://codeclimate.com/github/strebo/strebo/coverage
 
