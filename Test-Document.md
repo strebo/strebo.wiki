@@ -154,6 +154,10 @@ Automatic Travis CI PHPUnit Testing:
 
 Travis Build: https://travis-ci.org/strebo/strebo/
 
+Behat Testing Report (total 14 scenarios passing):
+
+![](https://raw.githubusercontent.com/strebo/strebo/master/documentation/Featurefile%20test.png)
+
 ###	4.2.2 Reporting on Test Coverage
 The Test report created on Travis is reported to Code Climate.  
 
