@@ -140,6 +140,9 @@ Our Final Paper you will find [here](https://1drv.ms/w/s!AktnWDhNa6JJhp4NhJDLZpw
 ## 7. [Software Architecture Document](https://github.com/strebo/strebo/wiki/Software-Architecture-Document)
 ## 8. [Risk Management](https://1drv.ms/x/s!AktnWDhNa6JJhp4JGe4I_h0l_pyWrA)
 ## 9. [Presentation](https://1drv.ms/p/s!AktnWDhNa6JJhpsFQ5tFQf8hU9JK1w)
+[Midterm Presentation](https://drive.google.com/file/d/0ByG2oZ8OAF4od01pS1NxMEVUcGc/view)
+
+[Final Presentation](https://1drv.ms/p/s!AktnWDhNa6JJhpsFQ5tFQf8hU9JK1w)
 ## 10. Blog Entries
 ### 10.1 [Vision](https://strebo.wordpress.com/2015/09/29/vision/)
 ### 10.2 Week 1: [Team Roles and Technologies](https://strebo.wordpress.com/2015/10/05/team-roles/)
